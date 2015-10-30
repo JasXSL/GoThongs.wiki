@@ -3,6 +3,7 @@ First things first. A quest in GoThongs is a series of cells (basically maps) th
 Each cell is a single linkset of max 64x64x64m. This also means you can use max 254 prims (2 prims are reserved for the level). Prim equivs don't matter as much so you can make complex meshes if you want to create long cells.
 
 These are the recommended first steps:
+
 1. Write down the story you want to tell.
 2. Decide if you want to split it into multiple quests, and possibly decide roughly how to split your quest into cells.
 3. Build a cell. I suggest making the root prim a 64x64x0.5m platform so you can see that you aren't going out of bounds with your cell. Also make sure to leave a prim for the DB2 prim (more on this in the scripting guide).
