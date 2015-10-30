@@ -7,3 +7,9 @@ Welcome to the GoThongs dev wiki!
 3. [Using the Dev HUD](LevelDev - Dev HUD)
 4. [Testing](LevelDev - Testing)
 5. [Submit for official approval](LevelDev - Submit)
+
+### Other topics
+* [Creating a GoThong](ThongDev - Physical)
+* [Creating a Monster](MonsterDev - Tutorial)
+* [Creating a Magic Effect](LevelDev - got FX)
+* [Using the XOBJ commandline](XOBJ Debug)
