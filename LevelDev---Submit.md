@@ -1,0 +1,1 @@
+If you want other players to be able to play your level, you have to submit it to JasX for approval. Currently you can't actually finish any quests because I haven't scripted that yet. So this will be added for later.
