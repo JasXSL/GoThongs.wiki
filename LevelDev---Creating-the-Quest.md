@@ -27,7 +27,7 @@ SS | (str)name, (float)vol | Sets the HUD soundspace when a player walks over th
 WL | (str)preset | Sets the user's windlight setting to this preset when the user walks over the prim.
 tFS | (str)sound | Sets the footstep sound when walking over this prim. See xobj_toonie/classes/ton Footsteps.lsl for a full list of supported footsteps.
 book  | (int)id | Loads a book from the database.
-STDIN  | void | Sends LocalConfMethod$stdInteract to the prim on interaction.
-LVIN  | void | Makes got Level raise the LevelMethod$interact event. See got Level for more info.
+STDIN  | void| Sends LocalConfMethod$stdInteract to the prim on interaction. Can be followed by any vars to identify the object.
+LVIN  | void | Makes got Level raise the LevelMethod$interact event. See got Level for more info. Can be followed by any vars to identify the object.
 ROOT  | void | Set the full description to ROOT to redirect the interaction to the root prim the interacted prim is linked to.
 
