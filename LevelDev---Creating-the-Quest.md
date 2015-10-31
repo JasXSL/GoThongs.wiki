@@ -6,7 +6,7 @@ These are the recommended first steps:
 
 1. Write down the story you want to tell.
 2. Decide if you want to split it into multiple quests, and possibly decide roughly how to split your quest into cells.
-3. Build a cell. I suggest making the root prim a 64x64x0.5m platform so you can see that you aren't going out of bounds with your cell. Also make sure to leave a prim for the DB2 prim (more on this in the scripting guide).
+3. Build a cell. I suggest making the root prim a 64x64x0.5m platform so you can see that you aren't going out of bounds with your cell. **The root prim also has to be at least 2 meters below the lowest point of the cell to prevent clipping through the ground.** Also make sure to leave a prim for the DB2 prim (more on this in the scripting guide).
 4. I suggest you keep scripts to a minimum (most if not all official levels have no scripts other than in the root prim. All scripted assets can be spawned when the level begins for ease of restarting upon a pro-mode wipe).
 5. Keep building cells until you are happy with the actual level design.
 
