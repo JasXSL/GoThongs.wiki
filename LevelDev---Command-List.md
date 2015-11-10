@@ -2,16 +2,16 @@ Glossary:
 
 Item | Type
 --- | ---
-Spawn | Something that is spawned from the HUD. Usually monsters.
-Asset | Something that is spawned from the cell's inventory. Usually triggers, water, doors etc but can have monster overrides.
+spawn | Something that is spawned from the HUD. Usually monsters.
+asset | Something that is spawned from the cell's inventory. Usually triggers, water, doors etc but can have monster overrides.
 DB | Data about monster and asset spawns stored locally in the level through DB2.
 
 
 
 Command | Args | Description
 --- | --- | ---
-save | void | Wipes all current save data and overwrites it with all assets currently spawned in the level
-load | void | Loads dummies for editing.
+save | group=default | Wipes all current save data and overwrites it with all assets currently spawned in the level. Group can be used to spawn something from a group. Just enter "save" to auto spawn when the level is spawned.
+load | group=default | Loads dummies for editing.
 load live | void | Loads everything as if it was live, but does not trigger cell changes.
 stats | void | Outputs stats about what you are currently storing and how much memory you are using.
 close | void | Opens a prompt if you want to clear all assets and spawns from the stage. Does not delete data.
