@@ -27,6 +27,7 @@ Nr. | Type | Description
 13 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
 
 Monster runtime flags
+
 Name | Dec.Nr | Description
 --- | --- | ---
 Monster$RF_IMMOBILE | 1 | Makes monster unable to move, can still rotate.
