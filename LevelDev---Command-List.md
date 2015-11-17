@@ -23,8 +23,10 @@ testSpawn | (int)id, (bool)live | Spawns a monster stored in the DB.
 add | void | Saves all currently spawned assets and spawns without overwriting.
 listSpawns | void | Returns a list of monsters stored in the DB. **The index is reset every time you save or add something!**
 listAssets | void | Returns a list of assets stored in the DB. **The index is reset every time you save or add something!**
-remSpawn | id | Removes a single monster from the DB by ID. Keep in mind the index is updated when ever you add or remove items to it.
-remAsset | id | Removes a single asset from the DB by ID. Keep in mind the index is updated when ever you add or remove items to it.
-
+remSpawn | (int)id | Removes a single monster from the DB by ID. Keep in mind the index is updated when ever you add or remove items to it.
+remAsset | (int)id | Removes a single asset from the DB by ID. Keep in mind the index is updated when ever you add or remove items to it.
+setAssetVal | (int)id, (int)index, (var)data | Sets index = data on asset id.
+setSpawnVal | (int)id, (int)index, (var)data | Sets index = data on spawn id.
+walkassist OR path OR walkpad | void | Spawns an assist prim to generate keyframed animation lists.
 
 
