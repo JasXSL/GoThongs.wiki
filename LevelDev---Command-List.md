@@ -28,5 +28,5 @@ remAsset | (int)id | Removes a single asset from the DB by ID. Keep in mind the 
 setAssetVal | (int)id, (int)index, (var)data | Sets index = data on asset id.
 setSpawnVal | (int)id, (int)index, (var)data | Sets index = data on spawn id.
 walkassist OR path OR walkpad | void | Spawns an assist prim to generate keyframed animation lists.
-
+cam | void | Returns a function to use to set a camera relative to the level's root prim.
 
