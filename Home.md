@@ -1,5 +1,6 @@
 Welcome to the GoThongs dev wiki!
 
+[Latest release notes](Release Notes Alpha 0.1.0)
 ### Quest Development
 1. [Creating the quest](LevelDev - Creating the Quest)
 2. [Create a database entry](LevelDev - Add to Database)
