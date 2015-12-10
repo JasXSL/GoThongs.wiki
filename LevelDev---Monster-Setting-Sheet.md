@@ -36,5 +36,8 @@ Monster$RF_NOROT | 4 | Monster will not rotate
 Monster$RF_NOAGGRO | 8 | Monster will not aggro any new players
 Monster$RF_FREEZE_AGGRO | 16 | Monster will not change aggro target until this is unset.
 Monster$RF_NO_DEATH | 32 | Monster will raise an event on death instead of removing itself.
+Monster$RF_INVUL | 64 | Monster is invulnerable.
+Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
+Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
 
-
+456 = Dummy monster flags for events
