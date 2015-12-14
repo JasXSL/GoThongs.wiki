@@ -41,4 +41,4 @@ Monster$RF_INVUL | 64 | Monster is invulnerable.
 Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
 
-456 = Dummy monster flags for events
+472 = Dummy monster flags for events
