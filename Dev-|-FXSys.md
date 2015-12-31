@@ -1,0 +1,1 @@
+If I try to explain this here, your brain would implode. Instead I suggest you check out the FXSys Examples in the GoThongs Dev kit.
