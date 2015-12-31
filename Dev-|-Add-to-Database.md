@@ -1,6 +1,4 @@
-For your mod to run. You must add it to the database. This is also where you add land and quests.
-
-1. Go to [The GoThongs mod site](http://jasx.org/lsl/got/) and log in.
+1. Log into the GoThongs website (jasx.org/lsl/got) and edit your mod.
 2. Click New Quest
 3. Set a name and generic difficulty. The name should preferably start with brackets and a unique identifier for your mod. Like "[JAS00] Landfall"
 4. Don't set public until the quest is finished.
