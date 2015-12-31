@@ -1,1 +1,0 @@
-Right now this is limited to admins. I hope to open it up for all users at some point.
