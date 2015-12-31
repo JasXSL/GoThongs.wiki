@@ -12,8 +12,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Create custom land](Dev | Land)
 * [Create book](Dev | Book)
 * [Add monster sex scene](Dev | Monster Sex Scene)
-
-
 * [Submit your mod to the main project](Dev | Submit)
 
 
