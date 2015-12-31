@@ -1,6 +1,6 @@
 Welcome to the GoThongs dev wiki!
 
-[Installing XOBJ and the GoThongs library.](Installing XOBJ and the GoThongs library)
+To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
 
 ### Mod Development
 1. [Creating the quest](Dev | Creating a Quest)
