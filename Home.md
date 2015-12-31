@@ -1,8 +1,8 @@
 Welcome to the GoThongs dev wiki!
-<input type="number" placeholder="Chance 0.0-1.0" class="param" />
-Installing XOBJ and the GoThongs library
+
 [Latest release notes](Release Notes Alpha 0.1.0)
-[Latest release notes](Release Notes Alpha 0.1.0)
+[Installing XOBJ and the GoThongs library.](Installing XOBJ and the GoThongs library)
+
 ### Quest Development
 1. [Creating the quest](LevelDev - Creating the Quest)
 2. [Create a database entry](LevelDev - Add to Database)
