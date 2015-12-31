@@ -10,6 +10,7 @@ Welcome to the GoThongs dev wiki!
 5. [Submit for official approval](Dev | Submit)
 
 ### Other topics
+* [Using the FX System](Dev | FXSys)
 * [Creating a GoThong](Dev | Physical)
 * [Creating a Monster](Dev | Monster)
 * [Creating a Spell](Dev | Spell)
