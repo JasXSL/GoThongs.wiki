@@ -3,10 +3,10 @@ Welcome to the GoThongs dev wiki!
 [Installing XOBJ and the GoThongs library.](Installing XOBJ and the GoThongs library)
 
 ### Mod Development
-1. [Creating the quest](Dev | Creating the Quest)
+1. [Creating the quest](Dev | Creating a Quest)
 2. [Create a database entry](Dev | Add to Database)
 3. [Using the Dev HUD](Dev | DevHUD)
-4. [Testing](Dev | Level Testing)
+4. [Testing](Dev | Testing)
 5. [Submit for official approval](Dev | Submit)
 
 ### Other topics
