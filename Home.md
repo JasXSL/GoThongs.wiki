@@ -1,7 +1,5 @@
 Welcome to the GoThongs dev wiki!
 
-[Latest release notes](Release Notes Alpha 0.1.0)
-
 [Installing XOBJ and the GoThongs library.](Installing XOBJ and the GoThongs library)
 
 ### Quest Development
