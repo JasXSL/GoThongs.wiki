@@ -2,16 +2,15 @@ Welcome to the GoThongs dev wiki!
 
 [Installing XOBJ and the GoThongs library.](Installing XOBJ and the GoThongs library)
 
-### Quest Development
-1. [Creating the quest](LevelDev - Creating the Quest)
-2. [Create a database entry](LevelDev - Add to Database)
-2. [Installing the required scripts](LevelDev - Script Repo)
-3. [Using the Dev HUD](LevelDev - Dev HUD)
-4. [Testing](LevelDev - Testing)
-5. [Submit for official approval](LevelDev - Submit)
+### Mod Development
+1. [Creating the quest](Dev | Creating the Quest)
+2. [Create a database entry](Dev | Add to Database)
+3. [Using the Dev HUD](Dev | DevHUD)
+4. [Testing](Dev | Level Testing)
+5. [Submit for official approval](Dev | Submit)
 
 ### Other topics
-* [Creating a GoThong](ThongDev - Physical)
-* [Creating a Monster](MonsterDev - Tutorial)
-* [Creating a Magic Effect](LevelDev - got FX)
-* [Using the XOBJ commandline](XOBJ Debug)
+* [Creating a GoThong](Dev | Physical)
+* [Creating a Monster](Dev | Monster)
+* [Creating a Spell](Dev | Spell)
+* [Using the XOBJ commandline](Dev | Commandline)
