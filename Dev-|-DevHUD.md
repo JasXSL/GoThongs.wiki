@@ -15,6 +15,13 @@ GoThongs uses XOBJ shared media. Which means that you will need a DB0 prim:
 GoThongs supports 2 player coop, so we will need to place down spawn locations. 
 
 1. Wear the Got dev HUD.
+2. Click P1 on the HUD and wait for the P1 text to spawn.
+3. Sit on the P1 object and move it into position where player 1 starts. Rotation is not saved, only position.
+4. Do the same with P2 for player 2.
+5. Say in chat: add
+6. Wait 10 sec until the items have been saved.
+7. Say: stats
+8. If the spawn points are not listed, say in chat: "debug got Level", wait for the level to refresh and then try add again.
 
 ### Add a monster
 Also change settings
