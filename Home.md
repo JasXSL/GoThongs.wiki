@@ -9,7 +9,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Script & Test your quest](Dev | Testing)
 * [Submit your mod to the main project](Dev | Submit)
 
-Dev | Add to Database
 
 
 ### Other topics
