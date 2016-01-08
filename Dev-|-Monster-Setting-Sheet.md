@@ -42,3 +42,18 @@ Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
 
 472 = Dummy monster flags for events
+
+NPC spells flags
+
+Name | Dec.Nr | Description
+--- | --- | ---
+NPCS$FLAG_ROOT | 1 | Monster is rooted while casting
+NPCS$FLAG_PACIFY | 2 | monster cannot attack while casting
+NPCS$FLAG_NOROT | 4 | Monster doesn't look at the target
+NPCS$FLAG_NO_INTERRUPT | 16 | Spell cannot be interrupted
+NPCS$FLAG_DISABLED_ON_START | 32 | Spell is disabled on start. Use NPCSpells$wipeCooldown(id) to reset cooldown
+NPCS$FLAG_REQUEST_CASTSTART | 64 | Will attempt to get a callback before casting
+NPCS$FLAG_RESET_CD_ON_INTERRUPT | 128 | Resets cooldown if interrupted
+NPCS$FLAG_CAST_AT_RANDOM | 256 | Tries to cast at a random visible target
+NPCS$FLAG_LOOK_OVERRIDE | 512 | Forces the monster to look at the victim even if it's not the target
+NPCS$ALLOW_MULTIPLE_CHECKS | 1024 | Use with FLAG_CAST_AT_RNADOM - Even if a player matches, it will still query all
