@@ -23,18 +23,5 @@ GoThongs supports 2 player coop, so we will need to place down spawn locations.
 7. Say: stats
 8. If the spawn points are not listed, say in chat: "debug got Level", wait for the level to refresh and then try add again.
 
-### Add a monster
-Also change settings
-_Info here_
-
-### Create a custom prop
-_Info here_
-
-### Use a template
-_Info here_
-
-### Add a custom script to an asset
-_Info here_
-
-### Creating a level runtime script
-_Info here_
+### Tutorials
+Please see the [main page](/) for tutorials
