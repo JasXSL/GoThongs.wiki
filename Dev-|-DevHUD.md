@@ -24,4 +24,4 @@ GoThongs supports 2 player coop, so we will need to place down spawn locations.
 8. If the spawn points are not listed, say in chat: "debug got Level", wait for the level to refresh and then try add again.
 
 ### Tutorials
-Please see the [main page](/) for tutorials
+Please see the wiki main page for tutorials on how to add things to your level.
