@@ -13,3 +13,7 @@ Because this is SL and we can't have nice things, we need to spawn things as the
 Let's say I want to move the first worm. I say listSpawns to get a list of HUD spawned objects and their index. The one I want to move is on index 0, because it was the first one we added and you can tell that it's not in the B spawn-kit. Also if you are uncertain of which monster is which you can say testSpawn x where x is the index of the monster. Just make sure to close and running testSpawn again once you figure out the monster you want to edit. Otherwise if you save the same monsters multiple times they will spawn duplicates. Now say testSpawn 0 to spawn the monster in dummy-mode. If you want to test a monster live you just say testSpawn x 1. I move the dummy I spawned and then run "remSpawn 0" to remove the original spawn to the index. Then say "add", wait a few sec and see the monster gets added again, but this time as index 1 because we theoretically added a new monster.
 
 ![](http://jasx.org/lsl/got/media/github_wiki/00_move.jpg)
+
+In the [Trigger](Tut | Trigger) tutorial I will show how to spawn the worm in spawn-kit "B".
+
+Please note that you have a fairly finite level of monsters. Say "stats" in chat to see how much free memory you have.
