@@ -1,0 +1,1 @@
+Footsteps is pretty simple, all you need to do is set the description of the surface a player walks over to "tFS$<footsteps>" such as tFS$WOOD for wood. You can find a full list of all the currently supported footsteps on the [XOBJ project page](https://github.com/JasXSL/SL-XOBJ/blob/master/xobj_toonie/classes/ton%20Footsteps.lsl)
