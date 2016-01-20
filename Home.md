@@ -30,11 +30,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Creating a Potion](Tut | Potion)
 * [Adding a Climbable Item](Tut | Climbable)
 * [Linking Cells Together](Tut | Linking Cells)
-
-
-
-
-
 * [Create a custom class](Tut | Class)
 
 ### Other topics
