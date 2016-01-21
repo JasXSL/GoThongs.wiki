@@ -2,12 +2,11 @@ Welcome to the GoThongs dev wiki!
 
 To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
 
-### Mod Development
+### Getting started
 * [Create a mod](Dev | Creating a Mod)
 * [Prepare a quest](Dev | Creating a Quest)
 * [Add Quest to Mod](Dev | Add Quest to Mod)
 * [Setting up the Level Scripts](Dev | DevHUD)
-* [Add monster sex scene](Dev | Monster Sex Scene)
 * [Submit your mod to the main project](Dev | Submit)
 
 ### Modding tutorials
@@ -29,6 +28,12 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Adding a Climbable Item](Tut | Climbable)
 * [Linking Cells Together](Tut | Linking Cells)
 * [Create a custom class](Tut | Class)
+* [Create a monster sex scene](Tut | Monster Sex Scene)
+* [Create a custom wearable thong](Tut | Physical Thong)
+* [Edit an existing world map](Tut | Edit World Map)
+* [Add to the world map](Tut | Add World Map)
+
+
 
 ### Other topics
 * [Using the FX System](Dev | FXSys)
