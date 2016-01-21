@@ -5,7 +5,7 @@ Let's create a key. We name it "Key" and set the description to:
 
 `D$Take Key$$LVIN$KEY1`
 
-IMG1
+![](http://jasx.org/lsl/got/media/github_wiki/03_key.jpg)
 
 D$Take Key means the HUD popup description is "Take Key". LVIN$KEY1 means that when a player interacts with the object, an event will be raised in the _MAIN script.
 
@@ -70,16 +70,18 @@ default
 
 Let's pick up the key and drop it into the object's inventory. 
 
-IMG2
+![](http://jasx.org/lsl/got/media/github_wiki/03_key_inv.jpg)
+
+Then let's say Spawn Key to spawn the key and position it, then add it as usual.
+
+![](http://jasx.org/lsl/got/media/github_wiki/03_key_add.jpg)
 
 I'm going to add a flag to the top of the script called BFL_KEY_TAKEN which will be used later on when we add a door.
 
-IMG3
+![](http://jasx.org/lsl/got/media/github_wiki/03_top_flag.jpg)
 
 In the _MAIN script we go and look in the LevelEvt$interact event and check if the task was "KEY1" (remember from the description). We'll set the BFL_KEY_TAKEN flag and set success to TRUE. Success set to TRUE will cause the key localconf to run interactSuccess() which will play a sound and delete the key.
 
-IMG4
+![](http://jasx.org/lsl/got/media/github_wiki/03_event_listener.jpg)
 
-
-
-## Direct scripted events
+## Adding the door
