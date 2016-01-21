@@ -1,1 +1,1 @@
-This page will be added once I actually script testing.
+See the modding tutorials on the front page on how to script your level!
