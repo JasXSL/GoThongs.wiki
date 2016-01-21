@@ -85,3 +85,101 @@ In the _MAIN script we go and look in the LevelEvt$interact event and check if t
 ![](http://jasx.org/lsl/got/media/github_wiki/03_event_listener.jpg)
 
 ## Adding the door
+
+Let's make a door that can only be opened after we get the key. I'm going to use the double doors from the first stage. This is the script:
+
+<pre>
+// Simple door script
+
+#define USE_EVENTS
+#include "got/_core.lsl"
+
+// Prim for door A
+integer A;
+float A_WIDTH;
+rotation A_ROT;
+vector A_POS;
+
+// Prim for door B
+integer B;
+float B_WIDTH;
+rotation B_ROT;
+vector B_POS;
+
+// Flags
+integer BFL;
+#define BFL_OPENED 1
+// Opens the door
+open(){
+    if(BFL&BFL_OPENED)return;
+    BFL = BFL|BFL_OPENED;
+    llTriggerSound("bf15bedf-2ed1-37d1-b73c-869f367f680b", 1);
+    rotation r = A_ROT*llEuler2Rot(<0,0,PI_BY_TWO>);
+    rotation r2 = B_ROT/llEuler2Rot(<0,0,PI_BY_TWO>);
+    llSetLinkPrimitiveParams(A, [
+        PRIM_POS_LOCAL, A_POS-llRot2Fwd(A_ROT)*(A_WIDTH/2)+llRot2Fwd(r)*(A_WIDTH/2),
+        PRIM_ROT_LOCAL, r,
+        PRIM_LINK_TARGET, B,
+        PRIM_POS_LOCAL, B_POS+llRot2Fwd(B_ROT)*(B_WIDTH/2)-llRot2Fwd(r2)*(B_WIDTH/2),
+        PRIM_ROT_LOCAL, r2
+    ]);
+}
+
+default
+{
+    on_rez(integer mew){llResetScript();}
+    state_entry()
+    {
+        // Get door parameters. You can write your own door script here. It's just standard rotations and stuff.
+        memLim(1.5);
+        
+        links_each(nr, name, 
+            if(name == "A")A = nr;
+            else if(name == "B")B = nr;
+        )
+        list pp = llGetLinkPrimitiveParams(A, [PRIM_POS_LOCAL, PRIM_ROT_LOCAL, PRIM_SIZE]);
+        vector v = llList2Vector(pp, 2);
+        A_WIDTH = v.x;
+        A_ROT = llList2Rot(pp, 1);
+        A_POS = llList2Vector(pp, 0);
+        
+        pp = llGetLinkPrimitiveParams(B, [PRIM_POS_LOCAL, PRIM_ROT_LOCAL, PRIM_SIZE]);
+        v = llList2Vector(pp, 2);
+        B_WIDTH = v.x;
+        B_ROT = llList2Rot(pp, 1);
+        B_POS = llList2Vector(pp, 0);
+    }
+    
+    #include "xobj_core/_LM.lsl"
+    
+    // This method is sent from _MAIN
+    if(METHOD == LocalConfMethod$stdInteract){
+        // If the interact was successful, open the door
+        if((integer)method_arg(1)){
+            open();
+        }
+        // Otherwise play a door is locked sound
+        else{
+            llTriggerSound("e7d96215-60e2-584d-f526-0d783850425a", 1);
+        }
+    }
+    #define LM_BOTTOM  
+    #include "xobj_core/_LM.lsl"  
+}
+</pre>
+
+I name the door "Double Door". Make sure the door has a description like:
+
+`D$Door$$LVIN$DOOR1`
+
+After making your door script, just add it to the inventory of the level. Say "spawn Double Door", position it and add it as per usual. 
+
+![](http://jasx.org/lsl/got/media/github_wiki/04_door_spawned.jpg)
+
+Let's add the door to the _MAIN script:
+
+![](http://jasx.org/lsl/got/media/github_wiki/04_main.jpg)
+
+Finally let's test play by live-spawning both assets.
+
+![](http://jasx.org/lsl/got/media/github_wiki/04_test.jpg)
