@@ -20,7 +20,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Adding a Trigger](Tut | Trigger)
 * [Adding an Interactive Asset](Tut | Interaction)
 * [Customizing Monster Settings](Tut | Descriptions)
-* [Creating a Custom Asset](Tut | Custom Asset)
 * [Creating a Cutscene](Tut | Cutscene)
 * [Creating a Boss Fight](Tut | Boss Fight)
 * [Creating a Monster Dialog](Tut | Dialog)
