@@ -1,1 +1,0 @@
-See the modding tutorials on the front page on how to script your level!
