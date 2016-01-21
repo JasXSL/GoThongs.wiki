@@ -7,7 +7,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Prepare a quest](Dev | Creating a Quest)
 * [Add Quest to Mod](Dev | Add Quest to Mod)
 * [Setting up the Level Scripts](Dev | DevHUD)
-* [Script & Test your quest](Dev | Testing)
 * [Add monster sex scene](Dev | Monster Sex Scene)
 * [Submit your mod to the main project](Dev | Submit)
 
