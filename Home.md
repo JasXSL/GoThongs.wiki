@@ -27,6 +27,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Creating a Potion *](Tut | Potion)
 * [Adding a Climbable Item *](Tut | Climbable)
 * [Linking Cells Together *](Tut | Linking Cells)
+* [Create a custom ability *](Tut | Custom Ability)
 * [Create a custom class *](Tut | Class)
 * [Create a monster sex scene *](Tut | Monster Sex Scene)
 * [Create a custom wearable thong *](Tut | Physical Thong)
@@ -36,8 +37,4 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 \* Not done yet
 
 ### Other topics
-* [Using the FX System](Dev | FXSys)
-* [Creating a GoThong](Dev | Physical)
-* [Creating a Monster](Dev | Monster)
-* [Creating a Spell](Dev | Spell)
 * [Using the XOBJ commandline](Dev | Commandline)
