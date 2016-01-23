@@ -21,7 +21,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Creating a Cutscene](Tut | Cutscene)
 * [Creating a Monster Dialog](Tut | Dialog)
 * [Programmatically Spawning a Monster](Tut | Programatically Spawning a Monster)
-* [Using the Spell System *](Tut | Spell System)
+* [Using the Spell System](Tut | Spell System)
 * [Adding Objective Hints *](Tut | Objective Hints)
 * [Creating a Potion *](Tut | Potion)
 * [Adding a Climbable Item *](Tut | Climbable)
