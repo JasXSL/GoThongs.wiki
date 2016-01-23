@@ -34,3 +34,4 @@ llSay(0, "Hello there, how are you? | [secondlife:///app/chat/10/good,_thank_you
 
 This will let the monster respond when the player clicks either the chat link or says the chat link messages in local chat.
 
+If you need a full implementation example, you can look at ms Gimp in MQ03_1 - Cabin on how the goblin gimp event there was handled. It's fully commented.
