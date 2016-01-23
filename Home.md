@@ -19,8 +19,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Adding an Interactive Asset](Tut | Interaction)
 * [Customizing Monster Settings](Tut | Descriptions)
 * [Creating a Cutscene](Tut | Cutscene)
-* [Creating a Boss Fight *](Tut | Boss Fight)
-* [Creating a Monster Dialog *](Tut | Dialog)
+* [Creating a Monster Dialog](Tut | Dialog)
 * [Programmatically Spawning a Monster *](Tut | Programatically Spawning a Monster)
 * [Using the Spell System *](Tut | Spell System)
 * [Adding Objective Hints *](Tut | Objective Hints)
@@ -33,6 +32,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Create a custom wearable thong *](Tut | Physical Thong)
 * [Edit an existing world map *](Tut | Edit World Map)
 * [Add to the world map *](Tut | Add World Map)
+* [Creating a Boss Fight *](Tut | Boss Fight)
 
 \* Not done yet
 
