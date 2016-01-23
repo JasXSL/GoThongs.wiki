@@ -24,7 +24,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Using the Spell System](Tut | Spell System)
 * [Adding Objective Hints](Tut | Objective Hints)
 * [Creating a Potion](Tut | Potion)
-* [Adding a Climbable Item *](Tut | Climbable)
+* [Adding a Climbable Item](Tut | Climbable)
 * [Linking Cells Together *](Tut | Linking Cells)
 * [Create a custom ability *](Tut | Custom Ability)
 * [Create a custom class *](Tut | Class)
