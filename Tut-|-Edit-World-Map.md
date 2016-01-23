@@ -28,6 +28,6 @@ Save, then load up GoThongs in SL. Go to the mods page and make sure you have en
 
 ![](http://jasx.org/lsl/got/media/github_wiki/07_enablemod.jpg)
 
-The icon should now be added to the world map.
+The icon should now be added to the world map. Since you didn't make any changes in the extension manager other than adding your landmark, any official changes made will not be overridden by your mod!
 
 ![](http://jasx.org/lsl/got/media/github_wiki/07_done.jpg)
