@@ -24,7 +24,7 @@ Be careful to not drag another landmark as you will then override it's default p
 
 ![](http://jasx.org/lsl/got/media/github_wiki/07_settings.jpg)
 
-Save and load up GoThongs in SL. Go to the mods page and make sure you have enabled your own mod.
+Save, then load up GoThongs in SL. Go to the mods page and make sure you have enabled your own mod.
 
 ![](http://jasx.org/lsl/got/media/github_wiki/07_enablemod.jpg)
 
