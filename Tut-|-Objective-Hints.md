@@ -45,3 +45,5 @@ updateObjectives(key id){
 If ID is a proper formatted key, then the function will only send the text to the ID (used when a player clicks). If we at any point in our _MAIN script want to output the objectives to all players (such as when the players complete an objective), we can simply do updateObjectives("");
 
 You'll have to write the middle part where you select the current objective yourself. But it shouldn't be too difficult.
+
+If you need an example of a full _MAIN script to look at: Check out all 3 MQ03 stages. Their code is open source and fully commented.
