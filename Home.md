@@ -11,6 +11,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 
 ### Modding tutorials
 * [Add a Monster to your Level](Tut | Spawn Monster)
+* [Loading a custom monster script](Tut | Monsterscript)
 * [Adding Footsteps to a Surface](Tut | Footsteps)
 * [Adding Ambient Sounds](Tut | Ambiance)
 * [Adding Windlight Settings](Tut | Windlight)
