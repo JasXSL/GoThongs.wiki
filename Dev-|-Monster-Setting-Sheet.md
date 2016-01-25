@@ -40,6 +40,7 @@ Monster$RF_NO_DEATH | 32 | Monster will raise an event on death instead of remov
 Monster$RF_INVUL | 64 | Monster is invulnerable.
 Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
+Monster$RF_IS_BOSS | 512 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
 
 472 = Dummy monster flags for events
 
