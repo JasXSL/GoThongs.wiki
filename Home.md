@@ -33,7 +33,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Create a custom wearable thong](Tut | Physical Thong)
 * [Edit an existing world map](Tut | Edit World Map)
 * [Add to the world map](Tut | Add World Map)
-* [Creating a Boss Fight *](Tut | Boss Fight)
+* [Creating a Boss Fight](Tut | Boss Fight)
 
 \* Not done yet
 
