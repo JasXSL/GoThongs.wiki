@@ -4,6 +4,8 @@ Now before you hit the continue button from your HUD, you need to package your m
 
 Rez the GoThongs Mod Installer and edit the script. Drag all the components of your mod (levels, attachments, animations, SpellFX, monsters etc) into the inventory. Now you just enter all the items into the manifest and compile. The installer will tell you if everything was set up properly. **All things have to be at least copy/trans to comply with the GoThongs GPL**. Once you no longer get any errors, you touch the box to install it. If you want to share the mod with someone, you just give them that box.
 
+*Putting the mod box on the website is on my to do list.*
+
 ## Add officially
 If you really like your mod and think it fits into the lore you can get it officially added to the world. In that case, contact a JasX admin and they can guide you.
 
