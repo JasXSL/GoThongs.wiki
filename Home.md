@@ -11,6 +11,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 
 ### Modding tutorials
 * [Add a Monster to your Level](Tut | Spawn Monster)
+* [Customizing Monster Settings](Tut | Descriptions)
 * [Loading a custom monster script](Tut | Monsterscript)
 * [Adding Footsteps to a Surface](Tut | Footsteps)
 * [Adding Ambient Sounds](Tut | Ambiance)
@@ -18,7 +19,6 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Adding Water](Tut | Water)
 * [Adding a Trigger](Tut | Trigger)
 * [Adding an Interactive Asset](Tut | Interaction)
-* [Customizing Monster Settings](Tut | Descriptions)
 * [Creating a Cutscene](Tut | Cutscene)
 * [Creating a Monster Dialog](Tut | Dialog)
 * [Programmatically Spawning a Monster](Tut | Programatically Spawning a Monster)
