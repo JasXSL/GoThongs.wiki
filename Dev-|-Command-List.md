@@ -1,3 +1,5 @@
+This is the command list for the dev HUD. Just type into local chat.
+
 Glossary:
 
 Item | Type
