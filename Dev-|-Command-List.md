@@ -14,7 +14,7 @@ Command | Args | Description
 --- | --- | ---
 save | group=default | Wipes all current save data and overwrites it with all assets currently spawned in the level. Group can be used to spawn something from a group. Just enter "save" to auto spawn when the level is spawned.
 load | group=default | Loads dummies for editing.
-load live | void | Loads everything as if it was live, but does not trigger cell changes.
+load live | void OR spawnGroup | Loads everything as if it was live, but does not trigger cell changes.
 stats | void | Outputs stats about what you are currently storing and how much memory you are using.
 close | void | Opens a prompt if you want to clear all assets and spawns from the stage. Does not delete data.
 purge | void | Purges all data stored in the level. Only use if you need to restart from scratch.
