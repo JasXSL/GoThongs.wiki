@@ -1,5 +1,6 @@
-Welcome to the GoThongs dev wiki!
+Welcome to the GoThongs wiki!
 
+# Modding
 To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
 
 ### Getting started
@@ -40,3 +41,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 
 ### Other topics
 * [Using the XOBJ commandline](Dev | Commandline)
+
+# Gameplay Guides & Lore
+
+* [Quest Walkthroughs](Quest Walkthroughs)
