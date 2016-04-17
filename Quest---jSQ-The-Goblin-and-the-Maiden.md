@@ -1,4 +1,4 @@
-The Goblin and the Maiden is an optional sidequest narrated by <person>. The story is about a fair maiden who is troubled by a cock goblin, but things might not turn out the way you expect.
+The Goblin and the Maiden is an optional sidequest narrated by !person!. The story is about a fair maiden who is troubled by a cock goblin, but things might not turn out the way you expect.
 
 ## Start
 1. Follow the road to the maiden's cottage. Talk to the maiden.
