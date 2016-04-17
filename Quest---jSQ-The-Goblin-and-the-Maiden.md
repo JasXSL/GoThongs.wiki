@@ -8,7 +8,7 @@ The Goblin and the Maiden is an optional sidequest narrated by <person>. The sto
 From here on you will have to complete 3 of the goblin's 5 tasks. There are 5 different outcomes to the end of the quest based on your choices from here on.
 
 > I'll list the possible endings here. But I'd rather the players figure out how to unlock the endings. Feel free to collaborate on this wiki page as you try to figure them out yourselves!
-> - Jas
+> /Jas
 
 ## Romance Ending
 You caused the goblin and maiden to fall in love.
