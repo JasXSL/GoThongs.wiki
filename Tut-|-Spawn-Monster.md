@@ -14,6 +14,6 @@ Let's say I want to move the first worm. I say listSpawns to get a list of HUD s
 
 ![](http://jasx.org/lsl/got/media/github_wiki/00_move.jpg)
 
-In the [Trigger](Tut | Trigger) tutorial I will show how to spawn the worm in spawn-kit "B".
+In the [Trigger](Tut | Trigger) tutorial I will show how to spawn the worm in group "B".
 
 Please note that you have a fairly finite level of monsters. Say "stats" in chat to see how much free memory you have.
