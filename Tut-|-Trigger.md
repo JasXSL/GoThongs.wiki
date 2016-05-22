@@ -18,7 +18,7 @@ Next up I'm going to say "add" and wait a few seconds, the trigger should have b
 
 ![](http://jasx.org/lsl/got/media/github_wiki/01_add.jpg)
 
-Now we need to listen to the trigger in the level main script. In the level trigger event we check if the data was SPAWN_B (which we set the trigger name entry to). If so, we run the level method: Level$intLoadSharp("B"); which loads any assets and monsters with spawn-tag B live (not dummies).
+Now we need to listen to the trigger in the level main script. In the level trigger event we check if the data was SPAWN_B (which we set the trigger name entry to). If so, we run the level method: Level$intLoadSharp("B"); which loads any assets and monsters of group B live (not dummies).
 
 ![](http://jasx.org/lsl/got/media/github_wiki/01_script.jpg)
 
