@@ -20,12 +20,16 @@ Nr. | Type | Description
 5 | float | Monster free roaming range.
 6 | int | Max HP 
 7 | float | Aggro range (default 15)
-8 | key | Aggro lost sound UUID
-9 | key | Damaged sound UUID
-10 | key | Melee attack sound UUID
-11 | key | Death sound UUID
-12 | key | Icon texture UUID
-13 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
+8 | key | Aggro sound
+9 | key | Aggro lost sound UUID
+10 | key | Damaged sound UUID
+11 | key | Melee attack sound UUID
+12 | key | Death sound UUID
+
+13 | key | Icon texture UUID
+14 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
+15 | arr | Drops. [[(str)name, (float)chance]]
+16 | team | 0 for NPC, 1 for PC
 
 Monster runtime flags
 
