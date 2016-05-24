@@ -25,7 +25,6 @@ Nr. | Type | Description
 10 | key | Damaged sound UUID
 11 | key | Melee attack sound UUID
 12 | key | Death sound UUID
-
 13 | key | Icon texture UUID
 14 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
 15 | arr | Drops. [[(str)name, (float)chance]]
