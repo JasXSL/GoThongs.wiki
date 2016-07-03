@@ -58,3 +58,72 @@ Now we need to add our visuals to the spells on the website. So go to the mod ed
 </pre>
 
 "_WEAPON_" gets translated to the proper animation for whatever weapon the player currently has equipped.
+
+Healing hymn has a cast time. So it looks like this:
+<pre>
+[
+  [
+    [
+      "CrescendoStrike"
+    ]
+  ],
+  "got_cast_finish",
+  "b8fff2e0-ec03-701e-9c14-4ebf8635e372",
+  [
+    0,
+    1,
+    [
+      7,
+      1,
+      0,
+      291,
+      1,
+      "<0,.5,1>",
+      3,
+      "<1,1,1>",
+      5,
+      "<.1,.1,0>",
+      6,
+      "<.5,.5,0>",
+      9,
+      8,
+      13,
+      0.05,
+      8,
+      "<0,0,0>",
+      15,
+      1,
+      16,
+      0,
+      17,
+      0,
+      18,
+      1,
+      21,
+      "<0,0,0>",
+      19,
+      0,
+      12,
+      "458f9504-a8a3-3318-c090-bce409e013fa",
+      2,
+      1,
+      4,
+      0,
+      26,
+      0.3,
+      27,
+      0,
+      22,
+      1.070796,
+      23,
+      1.070796
+    ]
+  ],
+  "got_cast_loop",
+  "184d3c9b-cd8d-c76d-beb0-90ebe13bdefe"
+]
+</pre>
+
+Notice the particle system followed by a cast loop animation and the cast loop sound.
+
+### Spell Data
