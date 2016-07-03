@@ -140,5 +140,5 @@ Here's a list of all constants:
 | A | Arousal points |
 | P | Pain points |
 | B | (0/1) Is behind target |
-
+| H | Cooldown multiplier |
 
