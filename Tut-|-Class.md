@@ -36,8 +36,12 @@ Go back to your mod page. Find the Classes section and hit New Class. Fill out t
 * Public : Check this once your class is ready to be added to crafting (mod also needs to be public).
 * Spells : Here you select the spells you created in the previous step. They will be added in the order they are displayed.
 
-Hit insert to save your class. 
+Hit insert to save your class. Once inserted, click Add to Inventory to add a copy of the thong to your game of thongs inventory.
 
 ### Visual effects
 Time to create some visual effects that will show up in SL. You can find the spell fx repo by editing linked parts on the HUD and scrolling down. The visuals are in the yellow box:
 ![](http://jasx.org/lsl/got/media/github_wiki/tutClass00.jpg)
+
+Feel free to write your own code as well. on_rez parameter will be positive when rezzed through the HUD. Drop your visuals into the yellow box once you're done.
+
+Now we need to add our visuals to the spells on the website. So go to the mod editor and select a spell to edit. See https://github.com/JasXSL/GoThongs/blob/master/Spell%20Data%20Readme.txt for info on what goes where. 
