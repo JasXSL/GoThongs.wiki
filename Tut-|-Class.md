@@ -141,4 +141,4 @@ Here's a list of all constants:
 | P | Pain points |
 | B | (0/1) Is behind target |
 | H | Cooldown multiplier |
-
+| M | Damage done multiplier from fx$SPELL_DMG_DONE_MOD - This is baked into D, but can come in handy as a separate value for percentage based increases |
