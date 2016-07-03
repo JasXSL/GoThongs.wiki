@@ -44,4 +44,15 @@ Time to create some visual effects that will show up in SL. You can find the spe
 
 Feel free to write your own code as well. on_rez parameter will be positive when rezzed through the HUD. Drop your visuals into the yellow box once you're done.
 
-Now we need to add our visuals to the spells on the website. So go to the mod editor and select a spell to edit. See https://github.com/JasXSL/GoThongs/blob/master/Spell%20Data%20Readme.txt for info on what goes where. 
+Now we need to add our visuals to the spells on the website. So go to the mod editor and select a spell to edit. See https://github.com/JasXSL/GoThongs/blob/master/Spell%20Data%20Readme.txt for info on what goes where. Since I only need a visual effect, a sound and an animation on cast finish for the first bard spell. I'll put the following into the visual editor:
+<pre>
+[
+  [
+    [
+      "PacingSlash"
+    ]
+  ],
+  "_WEAPON_",
+  "b8fff2e0-ec03-701e-9c14-4ebf8635e372"
+]
+</pre>
