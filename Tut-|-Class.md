@@ -1,1 +1,42 @@
-Feature not yet implemented. Check back later.
+### Creating the Spells
+The first thing you'll want to do is plan and create your spells. Go to the devtools for your mod and find the spell section. Click New Spell.
+
+Fill out the following information:
+* Name : The name of your spell
+* Mana : The mana cost of your spell. If negative it will restore mana.
+* CD : Cooldown of your spell in seconds.
+* Range : Range of your spell. Max is 10. Hitting melee or spell will set to the default melee or spell range.
+* Cast Time : How long it takes to cast. 0 is instant cast. Can use fractions.
+* Texture : Download got spells from http://jasx.org/lsl/generalmedia/Game%20Files/GoThongs/ for a template. This is the texture UUID that will be placed on the button on your HUD.
+* Description : Enter a description of what you would like your spell to do. This is what will be shown to the players.
+* Flags : See below.
+
+Flags:
+| Name | Meaning |
+| --- | --- |
+| Opponents | This spell can target opponents directly |
+| Caster | This spell can target the caster |
+| Friends | This spell can target friends |
+| No Facing Req | This spell does not require you to look at the target |
+| AoE | If used, uncheck all the values above. Makes the spell run on ALL players and NPCs within range. |
+| No Global CD | Does not trigger the global cooldown |
+| No Crits | Cannot critically hit |
+
+Create 5 abilities for your class this way. We'll add the spell effects and visuals in a bit.
+
+### Creating the class
+
+Go back to your mod page. Find the Classes section and hit New Class. Fill out the following fields:
+
+* Name : The name of your class.
+* Rarity : How rare it should be in crafting. 100 is default, lower is more rare and higher is more common. I suggest you just leave it at 100.
+* Image : A URL to an icon that should be used for your class. Should be 128x128px. A Template can be found at http://jasx.org/lsl/generalmedia/Game%20Files/GoThongs/
+* Global cooldown : Default 1.5, lets you speed up or slow down your class. I recommend putting it at either 1 for speedy classes or 1.5 for default classes.
+* Description : Write a short description of your class. HTML not allowed.
+* Public : Check this once your class is ready to be added to crafting (mod also needs to be public).
+* Spells : Here you select the spells you created in the previous step. They will be added in the order they are displayed.
+
+Hit insert to save your class. 
+
+### Visual effects
+Time to create some visual effects that will show up in SL.
