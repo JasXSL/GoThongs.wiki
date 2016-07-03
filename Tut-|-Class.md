@@ -133,6 +133,7 @@ Another thing you should consider using is the $MATH$ syntax which can be added 
 This will make the first value of damage durability a mathematical formula (D*7). D is a multiplier constant representing damage done effects. Such as arousal, critical hits, passives & temporary effects etc.
 
 Here's a list of all constants:
+
 | Name | Explanation |
 | --- | --- |
 | D | Damage done multiplier |
