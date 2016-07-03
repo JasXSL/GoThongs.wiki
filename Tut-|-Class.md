@@ -1,4 +1,4 @@
-### Creating the Spells
+## Creating the Spells
 The first thing you'll want to do is plan and create your spells. Go to the devtools for your mod and find the spell section. Click New Spell.
 
 Fill out the following information:
@@ -24,7 +24,7 @@ Flags:
 
 Create 5 abilities for your class this way. We'll add the spell effects and visuals in a bit.
 
-### Creating the class
+## Creating the class
 
 Go back to your mod page. Find the Classes section and hit New Class. Fill out the following fields:
 
@@ -38,7 +38,7 @@ Go back to your mod page. Find the Classes section and hit New Class. Fill out t
 
 Hit insert to save your class. Once inserted, click Add to Inventory to add a copy of the thong to your game of thongs inventory.
 
-### Visual effects
+## Visual effects
 Time to create some visual effects that will show up in SL. You can find the spell fx repo by editing linked parts on the HUD and scrolling down. The visuals are in the yellow box:
 ![](http://jasx.org/lsl/got/media/github_wiki/tutClass00.jpg)
 
@@ -126,7 +126,7 @@ Healing hymn has a cast time. So it looks like this:
 
 Notice the particle system followed by a cast loop animation and the cast loop sound.
 
-### Spell Data
+## Spell Data
 Time to create the actual spell data. For this, we'll use the FXSys examples that comes with the dev tools. You can simply paste the wrapper once you're done creating your effect into the Spell Wrapper textarea. In addition, you can paste another wrapper into selfcast if you want an effect to be run on the caster as well.
 
 Another thing you should consider using is the $MATH$ syntax which can be added anywhere in an FX wrapper to be replaced with a number upon spell cast. Example: ``FX_buildFX(fx$DAMAGE_DURABILITY, ["$MATH$D*7"])``<br />
