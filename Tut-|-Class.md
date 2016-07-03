@@ -39,4 +39,5 @@ Go back to your mod page. Find the Classes section and hit New Class. Fill out t
 Hit insert to save your class. 
 
 ### Visual effects
-Time to create some visual effects that will show up in SL.
+Time to create some visual effects that will show up in SL. You can find the spell fx repo by editing linked parts on the HUD and scrolling down. The visuals are in the yellow box:
+![](http://jasx.org/lsl/got/media/github_wiki/tutClass00.jpg)
