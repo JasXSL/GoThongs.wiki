@@ -56,3 +56,5 @@ Now we need to add our visuals to the spells on the website. So go to the mod ed
   "b8fff2e0-ec03-701e-9c14-4ebf8635e372"
 ]
 </pre>
+
+"_WEAPON_" gets translated to the proper animation for whatever weapon the player currently has equipped.
