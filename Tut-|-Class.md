@@ -127,3 +127,17 @@ Healing hymn has a cast time. So it looks like this:
 Notice the particle system followed by a cast loop animation and the cast loop sound.
 
 ### Spell Data
+Time to create the actual spell data. For this, we'll use the FXSys examples that comes with the dev tools. You can simply paste the wrapper once you're done creating your effect into the Spell Wrapper textarea. In addition, you can paste another wrapper into selfcast if you want an effect to be run on the caster as well.
+
+Another thing you should consider using is the $MATH$ syntax which can be added anywhere in an FX wrapper to be replaced with a number upon spell cast. Example: ``FX_buildFX(fx$DAMAGE_DURABILITY, ["$MATH$D*7"])``<br />
+This will make the first value of damage durability a mathematical formula (D*7). D is a multiplier constant representing damage done effects. Such as arousal, critical hits, passives & temporary effects etc.
+
+Here's a list of all constants:
+| Name | Explanation |
+| --- | --- |
+| D | Damage done multiplier |
+| A | Arousal points |
+| P | Pain points |
+| B | (0/1) Is behind target |
+
+
