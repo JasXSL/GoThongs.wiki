@@ -36,6 +36,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Add to the world map](Tut | Add World Map)
 * [Creating a Boss Fight](Tut | Boss Fight)
 * [Using serverside quest-vars](Tut | Questdata)
+* [Add or subtract gold](Tut | Add or subtract gold)
 
 \* Not done yet
 
