@@ -29,7 +29,7 @@ Nr. | Type | Description
 14 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
 15 | arr | Drops. [[(str)name, (float)chance]]
 16 | team | 0 for NPC, 1 for PC
-
+17 | range add | (int)decimeters - Increases the range players can hit this target from.
 Monster runtime flags
 
 Name | Dec.Nr | Description
