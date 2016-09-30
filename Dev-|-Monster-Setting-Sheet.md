@@ -31,6 +31,7 @@ Nr. | Type | Description
 16 | team | 0 for NPC, 1 for PC
 17 | range add | (int)decimeters - Increases the range players can hit this target from.
 Monster runtime flags
+18 | height add | (int)decimeters - Offset the height for where LOS is calculated. Default 0.5 above root prim.
 
 Name | Dec.Nr | Description
 --- | --- | ---
@@ -45,7 +46,7 @@ Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
 Monster$RF_IS_BOSS | 512 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
 Monster$RF_IS_FLYING | 1024 | Allows the monster to move freely on Z axis
-Monster$RF_IGNORE_LOS | 2048 | LOS is not needed for this monster to attack or be attacked, good on massive bosses on sloped terrain
+
 
 472 = Dummy monster flags for events
 
