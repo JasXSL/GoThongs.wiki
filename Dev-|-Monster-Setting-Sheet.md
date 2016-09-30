@@ -44,6 +44,8 @@ Monster$RF_INVUL | 64 | Monster is invulnerable.
 Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
 Monster$RF_IS_BOSS | 512 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
+Monster$RF_IS_FLYING | 1024 | Allows the monster to move freely on Z axis
+Monster$RF_IGNORE_LOS | 2048 | LOS is not needed for this monster to attack or be attacked, good on massive bosses on sloped terrain
 
 472 = Dummy monster flags for events
 
