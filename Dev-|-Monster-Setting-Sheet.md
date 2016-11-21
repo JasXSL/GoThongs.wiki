@@ -4,6 +4,7 @@ Task | Args | Description
 --- | --- | ---
 (int)any | (var)data | Sets monster LocalConf data. Look at a monster LocalConf script INI_DATA to see the list of items you can set.
 "SC" | script1, script2... | Requests scripts to be fetched from the root prim of the current cell. Works for assets as well.
+"HSC" | script1, script2... | Requests scripts to be fetched from the main GoT HUD script repo. Scripts dropped into the monster's inventory will automatically be loaded, but this can be useful to load other scripts on demand such as got Follower.
 "ID" | mixed | Sets an ID and data to be used to raise got Level monster events.
 "PR" | prim1, prim2... | Requests prims to be fetched from the root prim of the current cell.
 
