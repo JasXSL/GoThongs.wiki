@@ -31,8 +31,9 @@ Nr. | Type | Description
 15 | arr | Drops. [[(str)name, (float)chance]]
 16 | team | 0 for NPC, 1 for PC
 17 | range add | (int)decimeters - Increases the range players can hit this target from.
-Monster runtime flags
 18 | height add | (int)decimeters - Offset the height for where LOS is calculated. Default 0.5 above root prim.
+
+Monster runtime flags
 
 Name | Dec.Nr | Description
 --- | --- | ---
