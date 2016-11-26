@@ -35,20 +35,21 @@ Nr. | Type | Description
 
 Monster runtime flags
 
-Name | Dec.Nr | Description
+Name | Dec.Nr | Hex.Nr | Description
 --- | --- | ---
-Monster$RF_IMMOBILE | 1 | Makes monster unable to move, can still rotate.
-Monster$RF_PACIFIED | 2 | Monster will not use melee attacks but can aggro.
-Monster$RF_NOROT | 4 | Monster will not rotate
-Monster$RF_NOAGGRO | 8 | Monster will not aggro any new players
-Monster$RF_FREEZE_AGGRO | 16 | Monster will not change aggro target until this is unset.
-Monster$RF_NO_DEATH | 32 | Monster will raise an event on death instead of removing itself.
-Monster$RF_INVUL | 64 | Monster is invulnerable.
-Monster$RF_NO_TARGET | 128 | Monster cannot be targeted.
-Monster$RF_NO_SPELLS | 256 | Monster cannot cast spells.
-Monster$RF_IS_BOSS | 512 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
-Monster$RF_IS_FLYING | 1024 | Allows the monster to move freely on Z axis
-
+Monster$RF_IMMOBILE | 1 | 0x1 | Makes monster unable to move, can still rotate.
+Monster$RF_PACIFIED | 2 | 0x2 | Monster will not use melee attacks but can aggro.
+Monster$RF_NOROT | 4 | 0x4 | Monster will not rotate
+Monster$RF_NOAGGRO | 8 | 0x8 | Monster will not aggro any new players
+Monster$RF_FREEZE_AGGRO | 16 | 0x10 | Monster will not change aggro target until this is unset.
+Monster$RF_NO_DEATH | 32 | 0x20 | Monster will raise an event on death instead of removing itself.
+Monster$RF_INVUL | 64 | 0x40 | Monster is invulnerable.
+Monster$RF_NO_TARGET | 128 | 0x80 | Monster cannot be targeted.
+Monster$RF_NO_SPELLS | 256 | 0x100 | Monster cannot cast spells.
+Monster$RF_IS_BOSS | 512 | 0x200 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
+Monster$RF_IS_FLYING | 1024 | 0x400 | Allows the monster to move freely on Z axis
+Monster$RF_360_VIEW | 2048 | 0x800 | Ignores the aggro radius penalty for targets behind the NPC
+Monster$RF_FOLLOWER | 4096 | 0x1000 | Will not free roam
 
 472 = Dummy monster flags for events
 
