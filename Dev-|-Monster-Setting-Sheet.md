@@ -36,7 +36,7 @@ Nr. | Type | Description
 Monster runtime flags
 
 Name | Dec.Nr | Hex.Nr | Description
---- | --- | ---
+--- | --- | --- | ---
 Monster$RF_IMMOBILE | 1 | 0x1 | Makes monster unable to move, can still rotate.
 Monster$RF_PACIFIED | 2 | 0x2 | Monster will not use melee attacks but can aggro.
 Monster$RF_NOROT | 4 | 0x4 | Monster will not rotate
