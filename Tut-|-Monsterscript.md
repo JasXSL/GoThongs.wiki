@@ -41,7 +41,7 @@ default
 }
 </pre>
 
-Compile the script for now and minimize it. Then say "walkpad" in chat to spawn a walk designer. I'll copy the goblin's position and rotation and paste into the walkpad so they have the same root position and rotation. Then touch the walkpad. You should see "start pos SET"
+Compile the script for now and minimize it. Then say "walkpad" in chat to spawn a walk designer. I'll copy the goblin's position and rotation in the build tools floater and paste into the walkpad so they have the same root position and rotation. Then touch the walkpad. You should see "start pos SET"
 
 ![](http://jasx.org/lsl/got/media/github_wiki/09_goblin.jpg)
 
