@@ -37,6 +37,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Creating a Boss Fight](Tut | Boss Fight)
 * [Using serverside quest-vars](Tut | Questdata)
 * [Add or subtract gold](Tut | Add or subtract gold)
+* [Create a follower](Tut | Followers)
 
 \* Not done yet
 
