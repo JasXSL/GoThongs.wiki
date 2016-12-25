@@ -38,6 +38,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Using serverside quest-vars](Tut | Questdata)
 * [Add or subtract gold](Tut | Add or subtract gold)
 * [Create a follower](Tut | Followers)
+* [Using the GoT API](Tut | API)
 
 \* Not done yet
 
