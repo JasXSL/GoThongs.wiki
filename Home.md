@@ -1,5 +1,17 @@
 Welcome to the GoThongs wiki!
 
+#Viewer Compatibility
+If you want to play on viewers other than firestorm, you can use the following chat commands on channel 3, instead of the built in buttons. Ex: ``/3 wipeCells``
+
+|Command|Action|
+|---|---|
+|login|Logs you in again if you get logged out|
+|wipeCells|Cleans up the current level|
+|reset|Resets all scripts|
+|continueQuest|Sames as clicking continue quest on the HUD|
+|difficulty:0-5|Sets your difficulty level, from Casual (0) to bukakke (5)|
+
+
 # Modding
 To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
 
