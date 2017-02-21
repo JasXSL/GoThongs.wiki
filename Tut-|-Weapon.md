@@ -57,7 +57,7 @@ string proc = Passives_buildProc(
   wrapper    // This is where you want the effect to be applied. Look in your devtools template scripts in SL for scripts named FXSys Example. They are thorough examples of how to build an FX wrapper.
 );
 
-list out = [-1, proc]; // Add the proc to the list of passives added when the weapon is equipped
+list out = [FXCUpd$PROC, proc]; // Add the proc to the list of passives added when the weapon is equipped
 
 llOwnerSay(llList2Json(JSON_ARRAY, out])); // output the data to put in Passives & Procs textarea of the weapon editor.
 </pre>
