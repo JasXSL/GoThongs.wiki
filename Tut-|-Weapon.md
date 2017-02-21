@@ -1,0 +1,32 @@
+This tutorial will only cover how to add a custom weapon to game of thongs. I'll assume you have a mesh weapon ready to go.
+
+## Making a weapon for yourself
+The first part will cover how to make a custom weapon for you to use yourself.
+
+1. Create a box and align it roughly where you want the player's right hand to go. Then link your weapon to it so that the root prim is the box.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_1.jpg)
+2. Find the weapon script within the devtools template scripts library. The devtools are included with the GoT HUD package. Drop the got Weapon script into the root prim.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_2.jpg)
+3. Attach the weapon to your right hand and align it. Then edit linked parts on the root prim. Set the position and rotation to all zero. Then detach your weapon.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_3.jpg)
+4. Edit linked parts on the HUD and select the brown box.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_4.jpg)
+5. Drop your weapon into the inventory of this box.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_5.jpg)
+6. Now go to the got website at http://jasx.org/lsl/got and select your mod. The Weapons section is at the bottom. Click New Weapon to bring up the editor.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_6.jpg)
+7. Name should be the name of your weapon that will show up on the website. Main Hand is the name of the weapon you dropped into the HUD. Off Hand can be a second prim set up the same way or blank if you don't want an offhand weapon. Icon should be a 128x128 transparent PNG screenshot of your weapon. You can upload it to imgur and put a direct link to the image in this field. Checking the Public option will show the weapon in the weapons inventory to anyone who has activated your mod. Checking the Default option will allow anyone who uses your mod to equip it immediately. Read the section on how to share your weapon in the next section of the tutorial. Unsheathable should be used for staves and things that cannot be put into your hands. Anim Set lets you pick an animation set to use for the weapon. Currently there's no way of adding your own custom anim set, I might get on that in the future. Description is what you will see on the HUD when inspecting the weapon. Acquire-description is a short description on how to acquire the weapon.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_7.jpg)
+8. The bottom part lets you configure where the weapon attaches when sheathed. Hit sounds is sounds that will play when using a weapon enabled attack.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_8.jpg)
+9. After hitting insert, the weapon will be added to your on HUD inventory, can you can now activate it.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_9.jpg)
+10. I'm not entirely happy with the position of the weapons on my back, so I'll be dropping the following script into each weapon.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_10.jpg)
+11. Then update the back attachment positions accordingly.
+<br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_11.jpg)
+
+The weapon should now appear functioning in world. You can use it as it is, or you can add a proc or passive effect to it.
+
+##Procs/Passives
+Procs/passives are effects the weapon might have when using it. Such as granting a buff, dealing extra direct damage or applying passive benefits. This is all added in the passives/procs section of the weapon editor.
