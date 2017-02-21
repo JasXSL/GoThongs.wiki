@@ -33,10 +33,31 @@ Procs/passives are effects the weapon might have when using it. Such as granting
 
 Procs/passives is a 2-entry strided array with the values being (int)task, (var)data. For a list of all tasks, see [got FXCompiler.lsl](https://github.com/JasXSL/GoThongs/blob/master/classes/got%20FXCompiler.lsl).
 
-Examples:
+Passive:
 <pre>
 [1,0.1, 4,0.1] // Passively increase max HP by 10%, increase dodge change by 10%
 </pre>
 
+A proc has ID of -1 and expects data to be an array of [(int)targ, (str)script, (int)evt, (arr)args, (float)range]
 
+To help build your proc, you can use the Passives_buildProc function. Please see [got Passives.lsl](https://github.com/JasXSL/GoThongs/blob/master/classes/got%20Passives.lsl)
 
+Example:
+<pre>
+// This adds a 20% chance to heal the caster for 10% of their max HP when using a spell. And has a 10 second cooldown.
+list triggers = [
+    Passives_buildTrigger(Passives$TARG_SELF, "got SpellMan", SpellManEvt$complete, [], 0) // Proc from completing a spell cast
+];
+string proc = Passives_buildProc(
+  triggers,  // Event listeners that trigger the proc
+  1,         // Max 1 target (since it only procs on ourselves)
+  0.1,       // 10% proc chance
+  10,        // 10 seconds cooldown
+  0,         // Flags are not currently used, always set it to 0
+  wrapper    // This is where you want the effect to be applied. Look in your devtools template scripts in SL for scripts named FXSys Example. They are thorough examples of how to build an FX wrapper.
+);
+
+list out = [-1, proc]; // Add the proc to the list of passives added when the weapon is equipped
+
+llOwnerSay(llList2Json(JSON_ARRAY, out])); // output the data to put in Passives & Procs textarea of the weapon editor.
+</pre>
