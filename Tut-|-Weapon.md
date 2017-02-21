@@ -30,3 +30,13 @@ The weapon should now appear functioning in world. You can use it as it is, or y
 
 ##Procs/Passives
 Procs/passives are effects the weapon might have when using it. Such as granting a buff, dealing extra direct damage or applying passive benefits. This is all added in the passives/procs section of the weapon editor.
+
+Procs/passives is a 2-entry strided array with the values being (int)task, (var)data. For a list of all tasks, see [got FXCompiler.lsl](https://github.com/JasXSL/GoThongs/blob/master/classes/got%20FXCompiler.lsl).
+
+Examples:
+<pre>
+[1,0.1, 4,0.1] // Passively increase max HP by 10%, increase dodge change by 10%
+</pre>
+
+
+
