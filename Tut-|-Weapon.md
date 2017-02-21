@@ -61,3 +61,24 @@ list out = [FXCUpd$PROC, proc]; // Add the proc to the list of passives added wh
 
 llOwnerSay(llList2Json(JSON_ARRAY, out])); // output the data to put in Passives & Procs textarea of the weapon editor.
 </pre>
+
+Here I have applied the rally effect to my weapon.
+
+![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_12.jpg)
+
+You will have to reload your HUD by re-attaching it or saying ``debug #ROOT`` to download your updated effect.
+
+##Sharing your weapon
+If you want other players to use your weapon, you'll have to do a few things.
+
+1. Follow [the instructions to add your mod to the public mod page](https://github.com/JasXSL/GoThongs/wiki/Dev-%7C-Submit).
+2. Make sure your weapon is set to public.
+
+To distribute your weapon, there are two options.
+
+###Option 1 - Quest reward
+In the GoThongs quest editor is a dropdown where your weapon should now show up, so long as it's set to public and belongs to your selected mod.
+
+###Option 2 - Through an in world call
+At the top of the weapon editor is a field called ID. You can use this id to unlock the weapon via script. Ex:
+``Bridge$unlockWeapon(targ, idFromWeaponEditor);``
