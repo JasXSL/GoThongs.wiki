@@ -8,7 +8,7 @@ Here is an example state entry to set up the listener for the owner's HUD:
         // Start listening to the API channel for the owner
         llListen(GotAPI$chan(llGetOwner()), "", "", "");
         // Set up a connection to start receiving messages
-        GotAPI$bindThis();
+        GotAPI$bindThis(llGetOwner());
     }
 
 Next set up the listener like such:
