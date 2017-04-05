@@ -1,6 +1,6 @@
 Welcome to the GoThongs wiki!
 
-#Viewer Compatibility
+# Viewer Compatibility
 If you want to play on viewers other than firestorm, you can use the following chat commands on channel 3, instead of the built in buttons. Ex: ``/3 wipeCells``
 
 |Command|Action|
@@ -57,8 +57,8 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 \* Not done yet
 
 ### Other topics
-* [Using the XOBJ commandline](Dev | Commandline)
+[Using the XOBJ commandline](Dev | Commandline)
 
 # Gameplay Guides & Lore
 
-* [Quest Walkthroughs](Quest Walkthroughs)
+[Quest Walkthroughs](Quest Walkthroughs)
