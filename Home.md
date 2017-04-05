@@ -23,7 +23,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Installing and sharing your mod](Dev%20|%20Submit)
 
 ### Modding tutorials
-* [Add a Monster to your Level](Tut%20|%20Spawn Monster)
+* [Add a Monster to your Level](Tut%20|%20Spawn%20Monster)
 * [Customizing Monster Settings](Tut%20|%20Descriptions)
 * [Loading a custom monster script](Tut%20|%20Monsterscript)
 * [Adding Footsteps to a Surface](Tut%20|%20Footsteps)
