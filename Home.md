@@ -16,9 +16,9 @@ If you want to play on viewers other than firestorm, you can use the following c
 To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
 
 ### Getting started
-* [Create a mod](Dev%20|%20Creating a Mod)
-* [Prepare a quest](Dev%20|%20Creating a Quest)
-* [Add Quest to Mod](Dev%20|%20Add Quest to Mod)
+* [Create a mod](Dev%20|%20Creating%20a%20Mod)
+* [Prepare a quest](Dev%20|%20Creating%20a%20Quest)
+* [Add Quest to Mod](Dev%20|%20Add%20Quest%20to%20Mod)
 * [Setting up the Level Scripts](Dev%20|%20DevHUD)
 * [Installing and sharing your mod](Dev%20|%20Submit)
 
