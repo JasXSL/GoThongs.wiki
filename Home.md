@@ -52,6 +52,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Using the GoT API](Tut%20|%20API)
 * [Creating a Weapon*](Tut%20|%20Weapon)
 * [Making a quicktime event](Tut%20|%20QTE)
+* [Making a Challenge Dungeon](Tut%20|%20Challenge%20Dungeon)
 
 
 \* Not done yet
