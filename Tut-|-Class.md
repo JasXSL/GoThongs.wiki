@@ -12,6 +12,7 @@ Fill out the following information:
 * Flags : See below.
 
 Flags:
+
 | Name | Meaning |
 | --- | --- |
 | Opponents | This spell can target opponents directly |
