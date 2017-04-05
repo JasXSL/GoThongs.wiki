@@ -13,7 +13,7 @@ If you want to play on viewers other than firestorm, you can use the following c
 
 
 # Modding
-To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing XOBJ and the GoThongs library)
+To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](Installing%20XOBJ%20and%20the%20GoThongs%20library)
 
 ### Getting started
 * [Create a mod](Dev%20|%20Creating%20a%20Mod)
