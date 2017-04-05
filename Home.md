@@ -57,7 +57,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 \* Not done yet
 
 ### Other topics
-[Using the XOBJ commandline](Dev | Commandline)
+[Using the XOBJ commandline](Dev%20|%20Commandline)
 
 # Gameplay Guides & Lore
 
