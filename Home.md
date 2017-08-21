@@ -62,3 +62,4 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 
 # Gameplay Guides & Lore
 * [Quest Walkthroughs](Quest%20Walkthroughs)
+* [Difficulty Documentation](Difficulty)
