@@ -50,7 +50,7 @@ To follow these guides, make sure you set up the [GoThongs and XOBJ libraries.](
 * [Add or subtract gold](Tut%20|%20Add%20or%20subtract%20gold)
 * [Create a follower](Tut%20|%20Followers)
 * [Using the GoT API](Tut%20|%20API)
-* [Creating a Weapon*](Tut%20|%20Weapon)
+* [Creating a Weapon](Tut%20|%20Weapon)
 * [Making a quicktime event](Tut%20|%20QTE)
 * [Making a Challenge Dungeon](Tut%20|%20Challenge%20Dungeon)
 
