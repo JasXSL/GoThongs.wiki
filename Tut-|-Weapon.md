@@ -28,7 +28,7 @@ The first part will cover how to make a custom weapon for you to use yourself.
 
 The weapon should now appear functioning in world. You can use it as it is, or you can add a proc or passive effect to it.
 
-##Procs/Passives
+## Procs/Passives
 
 Procs/passives are effects the weapon might have when using it. Such as granting a buff, dealing extra direct damage or applying passive benefits. This is all added in the passives/procs section of the weapon editor.
 
@@ -69,7 +69,7 @@ Here I have applied the rally effect to my weapon.
 
 You will have to reload your HUD by re-attaching it or saying ``debug #ROOT`` to download your updated effect.
 
-##Sharing your weapon
+## Sharing your weapon
 If you want other players to use your weapon, you'll have to do a few things.
 
 1. Follow [the instructions to add your mod to the public mod page](https://github.com/JasXSL/GoThongs/wiki/Dev-%7C-Submit).
@@ -77,9 +77,9 @@ If you want other players to use your weapon, you'll have to do a few things.
 
 To distribute your weapon, there are two options.
 
-###Option 1 - Quest reward
+### Option 1 - Quest reward
 In the GoThongs quest editor is a dropdown where your weapon should now show up, so long as it's set to public and belongs to your selected mod.
 
-###Option 2 - Through an in world call
+### Option 2 - Through an in world call
 At the top of the weapon editor is a field called ID. You can use this id to unlock the weapon via script. Ex:
 ``Bridge$unlockWeapon(targ, idFromWeaponEditor);``
