@@ -11,8 +11,8 @@ Input is a POST request with a single parameter `tasks` containing a JSON array 
 
 ### Task Object
 
-| name | Type | Required | Description |
-| --- | --- | --- | --- |
+|name|Type|Required|Description|
+|---|---|---|---|
 | type | string | Yes | [Endpoint identifier](JSON%20REST%20API%20-%20Endpoint%20Identifiers) of the call |
 | target | string/array | Yes | A single or multiple targets of your call, such as an array of UUIDs |
 | data | object | Yes | An object of properties for your call |
