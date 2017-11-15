@@ -34,3 +34,49 @@ Resource objects with the data you specified.
 |---|---|---|
 | add_gold | integer | If gold was successfully modified, this will be the value you specified when making the call |
 
+
+
+
+
+## SetMap
+* Description: Modifies map data for a user.
+* Permissions: Map
+* Target: A single or an array of SL UUIDs
+
+**Data:**
+
+|name|type|required|Description|
+|---|---|---|---|
+| land| integer | no | An ID of a land to go to. When adding land to your mod, the ID is presented in the URL bar. |
+
+**Response:**
+
+|name|type|Description|
+|---|---|---|
+| land | integer | ID of land you successfully navigated to. 0 if it failed. |
+
+
+
+
+## SetSettings
+* Description: Modifies user settings.
+* Permissions: Settings
+* Target: A single or an array of SL UUIDs
+
+**Data:**
+
+|name|type|required|Description|
+|---|---|---|---|
+| active_thong | integer | no | ID of a user_thong asset. Sets your active thong. |
+| active_weapon | integer | no | ID of a user_weapon asset. Sets the weapon on your active thong. If used in conjunction with active_thong, the active_thong call will go through first. |
+| difficulty | integer | no | Difficulty number, between 0 (casual) and 4 (brutal). |
+
+
+**Response:**
+
+|name|type|Description|
+|---|---|---|
+| active_thong | integer | ID of thong activated. Only returned on success. |
+| active_weapon | integer | ID of weapon activated. Only returned on success. |
+| difficulty | integer | Difficulty set on avatar. Not included if the difficulty requested was -1 |
+
