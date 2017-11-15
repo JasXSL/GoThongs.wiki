@@ -29,6 +29,7 @@ Resource objects with the data you specified.
 | add_gold | integer | no | An integer specifying how much gold to add or subtract from a player, represented in copper. So 10 = 1 silver, 100 = 1 gold etc. |
 
 **Response:**
+
 |name|type|Description|
 |---|---|---|
 | add_gold | integer | If gold was successfully modified, this will be the value you specified when making the call |
