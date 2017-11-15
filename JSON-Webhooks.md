@@ -27,3 +27,10 @@ The GoT server expects a response using Content-Type: application/json with a JS
   data : [{id:(int)id, data:(var)response}]
 }
 </pre>
+
+## Libraries
+
+| Name | Language | Description |
+|---|---|---|
+| Todo | LSL | ??? |
+| [GoThongs Dev PHP](https://github.com/JasXSL/GoThongs-Dev-PHP) | PHP | ??? |
