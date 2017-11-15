@@ -110,3 +110,27 @@ Resource objects with the data you specified.
 | reagent_2 | integer | Nr Infused Tentacles added, 0 on fail. |
 | reagent_3 | integer | Nr Thuul Crystals added, 0 on fail. |
 
+
+
+
+
+
+## AddExperience
+* Description: Add experience to users' active thongs.
+* Permissions: Experience
+* Target: A single or an array of SL UUIDs
+
+**Data:**
+
+|name|type|required|Description|
+|---|---|---|---|
+| exp | integer | yes | Amount of experience to add. Must be positive. |
+
+**Response:**
+
+|name|type|Description|
+|---|---|---|
+| levels_gained | integer | Nr levels the user gained |
+
+
+
