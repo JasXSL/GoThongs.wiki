@@ -1,7 +1,7 @@
 These are asset types supported by GetAssetData. Linkage allows you to set the field as an object to get a related object.
 
 
-### User
+### user
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
@@ -46,7 +46,7 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 
 
-### Thong
+### thong
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
@@ -69,7 +69,7 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 
 
-### Weapon
+### weapon
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
@@ -99,7 +99,7 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 
 
-### Book
+### book
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
@@ -112,3 +112,125 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 | mod | integer | | ID of the mod that added this book. |
 
 
+
+
+
+### quest
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+### dotr_quest
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+
+### spell
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+
+### land
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+
+### user_weapon
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+### user_thong
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+### user_enchants
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+
+
+
+### enchant
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
+|  | integer |  |  |
