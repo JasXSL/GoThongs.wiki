@@ -33,3 +33,6 @@ Only one of jsonapi or errors key will be present. Errors contains a list of fat
 If you don't want to use an existing library, here is a list of libraries to use.
 
 **TODO: Add libraries**
+
+## Target Restrictions
+All targets are restricted to either a user that has enabled your mod, or an asset that was official or added by your mod.
