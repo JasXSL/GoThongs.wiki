@@ -13,7 +13,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** The type you specified in data
+* **Type:** The type you specified in data
 * **Id:** GoT Asset ID of the type you specified
 * **Data:** Attributes and/or relationships of the data you specified.
 
@@ -33,7 +33,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** user_modified
+* **Type:** user_modified
 * **Id:** SL Avatar UUID of target
 
 **Data:**
@@ -59,7 +59,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** user_modified
+* **Type:** user_modified
 * **Id:** SL Avatar UUID of target
 
 **Data:**
@@ -87,7 +87,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** user_modified
+* **Type:** user_modified
 * **Id:** SL Avatar UUID of target
 
 **Data:**
@@ -120,7 +120,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** user_modified
+* **Type:** user_modified
 * **Id:** SL Avatar UUID of target
 
 **Data:**
@@ -151,7 +151,7 @@ Endpoint identifiers are the various request types you can make to the API.
 
 **Response:**
 
-* **Type: ** user_modified
+* **Type:** user_modified
 * **Id:** SL Avatar UUID of target
 
 **Data:**
