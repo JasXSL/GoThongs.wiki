@@ -37,3 +37,10 @@ Example request:
 
 This call would fetch a single user object (still wrapped in an array for SL simplicity) for Jasdac Stockholm. The object would contain the attribute "gold" with his current gold, as well as a related linkage object to active_thong. The active thong resource would end up in the 'included' array for the call and contain the level of Jasdac's currently active thong as an attribute. The active thong resource would also link to a thong resource. The thong resource will have the name of the thong class.
 
+## Restrictions
+The entry point is restricted depending on its type:
+
+* *User/User asset such as thongs owned by a user:* The target user having your mod enabled.
+* *Generic assets such as a class or spell:* The asset being either official or part of your mod.
+
+Any related objects are not limited, including party user data and thongs in inventory added by other mods.
