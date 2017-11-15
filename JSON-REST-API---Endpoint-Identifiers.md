@@ -80,3 +80,33 @@ Resource objects with the data you specified.
 | active_weapon | integer | ID of weapon activated. Only returned on success. |
 | difficulty | integer | Difficulty set on avatar. Not included if the difficulty requested was -1 |
 
+
+
+
+
+
+## AddResources
+* Description: Subtract essence or reagents from users.
+* Permissions: Resources
+* Target: A single or an array of SL UUIDs
+
+**Data:**
+
+|name|type|required|Description|
+|---|---|---|---|
+| essence | integer | no | A number specifying how much essence to add. Must be negative. |
+| reagent_0 | integer | no | A number specifying how many Common Manaflowers to add. Must be negative. |
+| reagent_1 | integer | no | A number specifying how many Shimmering Eggs to add. Must be negative. |
+| reagent_2 | integer | no | A number specifying how many Infused Tentacles to add. Must be negative. |
+| reagent_3 | integer | no | A number specifying how many Thuul Crystals to add. Must be negative. |
+
+**Response:**
+
+|name|type|Description|
+|---|---|---|
+| essence | integer | Nr essence successfully added, 0 on fail. |
+| reagent_0 | integer | Nr Common Manaflowers successfully added, 0 on fail. |
+| reagent_1 | integer | Nr Shimmering Eggs  added, 0 on fail. |
+| reagent_2 | integer | Nr Infused Tentacles added, 0 on fail. |
+| reagent_3 | integer | Nr Thuul Crystals added, 0 on fail. |
+
