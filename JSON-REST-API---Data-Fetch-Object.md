@@ -45,5 +45,5 @@ The entry point is restricted depending on its type:
 
 Any related objects are not limited, including party user data and thongs in inventory added by other mods.
 
-## Supported Fields
-Please see [Data Fetch Fields](JSON-REST-API---Data-Fetch-Field)
+## Supported Types & Fields
+Please see [Data Fetch Fields](JSON-REST-API---Data-Fetch-Types)
