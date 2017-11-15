@@ -180,14 +180,16 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | A unique ID |
+| name | string |  | Name of the land |
+| flags | integer |  | A bitwise combination: 0x1 = Public, 0x2 = Deleted |
+| image | string |  | A URL or file name of an image to use as the background. |
+| landmarks | array |  | An array of landmark objects: {id:(str)mapUnique_id, icon:(int)icon_id, name:(str)name, goto_land:(int)land, givequest:(int)give_quest, service:(int)offer_service, x:position_x, y:position_y, creator:(Int)creator, mod:(int)mod} Offer service can be one of the following: 1 = thongsmithing, 2 = shop, 3 = enchanter, 4 = unused, 5 = dotr |
+| subof | integer | land | A land asset ID which is the parent of this location |
+| creator | integer |  | A GoT ID of the creator of this land |
+| mod | integer |  | ID of the mod that added this land. |
+| extends | integer | land | ID of a land asset this land extends. |
+
 
 
 
