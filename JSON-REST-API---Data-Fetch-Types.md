@@ -141,14 +141,14 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | A unique ID of the quest. |
+| dungeon | integer | quest | An ID of the quest asset needed to complete this challenge. |
+| reward_type | integer |  | Type of reward to give. 0 = Essence, 1 = Weapon, 2 = Reagents |
+| reward_data | array |  | Varies depending on type. Essence: [(int)essence], Weapon: [(int)weapon_id], Reagents: [(int)rarity, (int)amount] |
+| date | integer |  | Unix timestamp of when the contract was first offered. |
+| claimed | integer |  | The user has completed the dungeon and collected the reward. |
+| completed | integer |  | The user has completed the dungeon. |
+| user | integer |  | GoT ID of the user who has this contract |
 
 
 
