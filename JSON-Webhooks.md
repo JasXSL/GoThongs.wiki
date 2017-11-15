@@ -33,4 +33,4 @@ The GoT server expects a response using Content-Type: application/json with a JS
 | Name | Language | Description |
 |---|---|---|
 | Todo | LSL | ??? |
-| [GoThongs Dev PHP](https://github.com/JasXSL/GoThongs-Dev-PHP) | PHP | ??? |
+| [GoThongs Dev PHP](https://github.com/JasXSL/GoThongs-Dev-PHP) | PHP | Official library by JasX |
