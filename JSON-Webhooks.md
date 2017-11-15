@@ -34,3 +34,6 @@ The GoT server expects a response using Content-Type: application/json with a JS
 |---|---|---|
 | Todo | LSL | ??? |
 | [GoThongs Dev PHP](https://github.com/JasXSL/GoThongs-Dev-PHP) | PHP | Official library by JasX |
+
+## Supported Asset Types
+See [Asset Types](JSON-Webhooks-|-Supported-Asset-Types)
