@@ -7,11 +7,14 @@ When a user tries to access an asset with JSON fetch enabled, a request is sent 
 Content-Cype: application/json
 Got-Mod-Token: <your JSON key>
 POST:
-{
-  id : (key)sl_uuid,
-  type : (str)asset_type,
-  asset_id : (int)asset_unique_id
-}
+[
+  {
+    id : (key)sl_uuid,
+    type : (str)asset_type,
+    asset_id : (int)asset_unique_id
+  },
+  ...
+]
 </pre>
 
 Note that POST data is just a JSON array, making it easier to read the POST data in LSL, but harder in other languages. In PHP you can use `$post = json_decode(file_get_contents('php://input'), true);`
