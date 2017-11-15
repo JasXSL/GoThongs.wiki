@@ -12,7 +12,10 @@ Endpoint identifiers are the various request types you can make to the API.
 | fields | object | yes | A [data fetch object](JSON%20REST%20API%20-%20Data%20Fetch%20Object) explaining what data you want about each asset |
 
 **Response:**
-Resource objects with attributes and/or relationships of the data you specified.
+
+* **Type: ** The type you specified in data
+* **Id:** GoT Asset ID of the type you specified
+* **Data:** Attributes and/or relationships of the data you specified.
 
 
 
@@ -29,6 +32,11 @@ Resource objects with attributes and/or relationships of the data you specified.
 | add_gold | integer | no | An integer specifying how much gold to add or subtract from a player, represented in copper. So 10 = 1 silver, 100 = 1 gold etc. |
 
 **Response:**
+
+* **Type: ** user_modified
+* **Id:** SL Avatar UUID of target
+
+**Data:**
 
 |name|type|Description|
 |---|---|---|
@@ -50,6 +58,11 @@ Resource objects with attributes and/or relationships of the data you specified.
 | land| integer | no | An ID of a land to go to. When adding land to your mod, the ID is presented in the URL bar. |
 
 **Response:**
+
+* **Type: ** user_modified
+* **Id:** SL Avatar UUID of target
+
+**Data:**
 
 |name|type|Description|
 |---|---|---|
@@ -73,6 +86,11 @@ Resource objects with attributes and/or relationships of the data you specified.
 
 
 **Response:**
+
+* **Type: ** user_modified
+* **Id:** SL Avatar UUID of target
+
+**Data:**
 
 |name|type|Description|
 |---|---|---|
@@ -102,6 +120,11 @@ Resource objects with attributes and/or relationships of the data you specified.
 
 **Response:**
 
+* **Type: ** user_modified
+* **Id:** SL Avatar UUID of target
+
+**Data:**
+
 |name|type|Description|
 |---|---|---|
 | essence | integer | Nr essence successfully added, 0 on fail. |
@@ -127,6 +150,11 @@ Resource objects with attributes and/or relationships of the data you specified.
 | exp | integer | yes | Amount of experience to add. Must be positive. |
 
 **Response:**
+
+* **Type: ** user_modified
+* **Id:** SL Avatar UUID of target
+
+**Data:**
 
 |name|type|Description|
 |---|---|---|
