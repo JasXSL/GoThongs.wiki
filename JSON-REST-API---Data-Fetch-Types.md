@@ -46,3 +46,24 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 
 
+### Thong
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+| id | integer | | A unique ID for the class |
+| name | string | | Name of the class |
+| flags | integer | | Bitwise combination of 0x1 = public, 0x2 = deleted, 0x8 = no_weapons, 0x10 = no_thongsmith |
+| rarity | float | | A float representation of how common it is. 100 common, 25 is uncommon, 5 rare, 1 very rare and 0 legendary |
+| abil0 | integer | spell | An ID of a spell asset in the bottom slot (button 5) |
+| abil1 | integer | spell | An ID of a spell asset in the first slot (button 1) |
+| abil2 | integer | spell | An ID of a spell asset in the second slot (button 2) |
+| abil3 | integer | spell | An ID of a spell asset in the third slot (button 3) |
+| abil4 | integer | spell | An ID of a spell asset in the fourth slot (button 4) |
+| image | string |  | A URL or file name to the thong icon. |
+| texture | string |  | A second life texture key of the icon above. |
+| gcd | float |  | The global cooldown of the class. |
+| description | string | | Class description |
+| creator | integer | | GoT ID of the creator of the class |
+| mod | integer | | ID of the mod of the class |
+| default_weapon | integer | weapon | ID of a weapon asset this class starts with |
+
