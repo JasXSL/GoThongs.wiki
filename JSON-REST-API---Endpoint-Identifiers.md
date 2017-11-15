@@ -12,7 +12,7 @@ Endpoint identifiers are the various request types you can make to the API.
 | fields | object | yes | A [data fetch object](JSON%20REST%20API%20-%20Data%20Fetch%20Object) explaining what data you want about each asset |
 
 **Response:**
-Resource objects with the data you specified.
+Resource objects with attributes and/or relationships of the data you specified.
 
 
 
