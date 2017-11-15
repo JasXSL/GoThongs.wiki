@@ -67,3 +67,48 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 | mod | integer | | ID of the mod of the class |
 | default_weapon | integer | weapon | ID of a weapon asset this class starts with |
 
+
+
+### Weapon
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+| id | integer | | Unique ID of the weapon |
+| name | string | | Name of the weapon |
+| creator | integer | | GoT ID of the user who made the weapon |
+| mod | integer | | ID of the mod this weapon belongs to |
+| mainhand | string | | Name of object attached to main hand |
+| offhand | string | | Name of object attached to off hand |
+| created | integer | | Unix timestamp of creation date |
+| updated | string | | Timestamp of last updated date |
+| stats | array | | A GoT passives array active while the weapon is equipped |
+| flags | integer | | A bitwise combination 0x1 = deleted, 0x2 = public, 0x4 = stock_weapon, 0x8 = no_unsheathe, 0x10 = dotr_reward |
+| icon | string | | A URL or file name of the weapon's icon |
+| description | string | | Description of the weapon's effects |
+| anim_set | integer | | Animation set used. 0 = fists, 1 = two handed, 2 = one handed, 3 = dual wield slashing, 4 = dual wield thrusting |
+| mainhand_slot | integer | | An attachment point. See http://wiki.secondlife.com/wiki/LlAttachToAvatar for acceptable slots. |
+| offhand_slot | integer | | An attachment point. See http://wiki.secondlife.com/wiki/LlAttachToAvatar for acceptable slots. |
+| mainhand_back_pos | string | | A vector string offset for the weapon's main hand back position. |
+| offhand_back_pos | string | | A vector string offset for the weapon's offhand back position. |
+| mainhand_back_rot | string | | A rotation string offset for the weapon's main hand back rotation. |
+| offhand_back_rot | string | | A rotation string offset for the weapon's offhand back rotation. |
+| acquire_description | string | | A vector string offset for the weapon's main hand back position. |
+| hit_sounds | array | | Contains an array of sound UUIDs of sounds that play when attacking with the weapon. |
+
+
+
+
+
+### Book
+
+| Field | Type | Linkage | Description |
+|---|---|---|---|
+| id | integer | | A unique ID for this book. |
+| name | string | | A unique name used in the in world object description to open the book. |
+| displayname | string | | Name displayed in library |
+| flags | integer | | A bitwise combination. 0x1 = Public, 0x2 = Collectible  |
+| pages | array | | An array of strings, each representing one page of the book. |
+| creator | integer | | GoT ID of the user that created this book. |
+| mod | integer | | ID of the mod that added this book. |
+
+
