@@ -198,43 +198,33 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | A unique id of this weapon asset. |
+| weapon | integer | weapon | ID of the weapon asset. |
+| flags | integer |  | A bitwise combination: 0x1 = Seen, 0x2 = Deleted |
 
 
 ### user_thong
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-
+| id | integer |  | A unique ID |
+| thong | integer | thong | The thong asset (class). |
+| flags | integer |  | A bitwise combination:  |
+| level | integer |  | 0x1 = no_trade (unused), 0x2=no_delete, 0x4 = deleted, 0x8 = enhanced (unused), 0x10 = seen |
+| experience | integer |  | Current experience points |
+| weapon | integer | weapon | ID of the weapon asset used |
+| enchants | array | enchant | Array of IDs of enchant assets applied to this thong. |
 
 
 ### user_enchants
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | a unique id |
+| user | integer |  | GoT ID of the user who owns this enchant |
+| enchant | integer |  | ID of the enchant asset |
+| seen | integer |  | Asset has been seen in inventory, if not set, it's new |
+| quantity | integer |  | Nr of these enchants are in the inventory |
 
 
 
@@ -242,11 +232,13 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | A unique ID |
+| name | string |  | Name of the enchant |
+| description | string |  | Enchant effect description |
+| mod | integer |  | ID of the mod this enchant is from |
+| creator | integer |  | GoT ID of the user who created this. |
+| passives | array |  | An array of passives to apply while this enchant is socketed in the active thong. |
+| rarity | integer |  | A rarity between 0 and 4 |
+| icon | string |  | A URL or file name of the icon. |
+| flags | integer |  | A bitwise combination: 0x1 = Public, 0x2 = Not researchable |
+
