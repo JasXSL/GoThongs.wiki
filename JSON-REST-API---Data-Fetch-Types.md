@@ -157,14 +157,21 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | Unique id for this spell. |
+| name | string |  | Name of this spell |
+| flags | integer |  | Bitwise flags: 0x1 = Deleted |
+| texture | string |  | Texture UUID to go on the ability |
+| fxwrapper | array |  | A GoT FX wrapper to send to the target (see the custom spell tutorial) |
+| description | string |  | Spell description |
+| mana | integer |  | Points of mana to consume. |
+| cooldown | float |  | Seconds for spell to recharge. |
+| target_flags | integer |  | Targets of this spell. See the custom spell tutorial. |
+| range | integer |  | Range of spell in meters. |
+| casttime | float |  | Time to cast the spell in seconds. |
+| fx | array |  | Array of cast visuals. See the custom spell tutorial. |
+| selfcast | array |  | An FX wrapper to add to the caster. |
+| creator | integer |  | A GoT ID of the creator |
+| mod | integer |  | ID of the mod the added the spell. |
 
 
 
