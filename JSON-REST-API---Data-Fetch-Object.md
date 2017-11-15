@@ -44,3 +44,6 @@ The entry point is restricted depending on its type:
 * *Generic assets such as a class or spell:* The asset being either official or part of your mod.
 
 Any related objects are not limited, including party user data and thongs in inventory added by other mods.
+
+## Supported Fields
+Please see [Data Fetch Fields](JSON-REST-API---Data-Fetch-Field)
