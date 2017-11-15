@@ -119,14 +119,21 @@ These are asset types supported by GetAssetData. Linkage allows you to set the f
 
 | Field | Type | Linkage | Description |
 |---|---|---|---|
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
-|  | integer |  |  |
+| id | integer |  | Unique ID of quest. |
+| name | string |  | Name of quest. |
+| flags | integer |  | A bitwise combination. 0x1 = public, 0x2 = no_abandon(only the first quest has access), 0x4 = challenge_mode, 0x10 = main story(only official mods) |
+| description | string |  | Quest giver text. |
+| completion_description | string |  | Text said by the questgiver if visited after finishing the quest |
+| questgiver_icon | string |  | URL or file of any quest giver icon. (Person that shows up when you click the quest start in world) |
+| cells | array |  | A nested array with [(str)object_name, (str)load_bar_description, (int)nr_monsters(unused)] |
+| difficulty | integer |  | Between 0 and 4. Unused. |
+| completion_set_land | integer | land | A land asset ID to teleport the player to after finishing the quest. |
+| creator | integer |  | A GoT ID of the quest creator. |
+| mod | integer |  | ID of the mod that added this quest. |
+| weapon_reward | integer | weapon | ID of a weapon asset to unlock after handing the quest id. Or 0 if none. |
+| minplayers | integer |  | Minimum players for this quest. |
+| maxplayers | integer |  | Maximum players for this quest. |
+
 
 
 
