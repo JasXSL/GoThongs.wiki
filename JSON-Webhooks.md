@@ -36,7 +36,7 @@ The GoT server expects a response using Content-Type: application/json with a JS
 
 | Name | Language | Description |
 |---|---|---|
-| Todo | LSL | ??? |
+| [GoThongs API LSL](https://github.com/JasXSL/GoThongs-API-LSL) | lsl | Official XOBJ-based library allowing you to make requests and use webhooks by simply using scripts in Second Life |
 | [GoThongs Dev PHP](https://github.com/JasXSL/GoThongs-Dev-PHP) | PHP | Official library by JasX |
 
 ## Supported Asset Types
