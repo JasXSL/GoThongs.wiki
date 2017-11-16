@@ -7,17 +7,21 @@ When a user tries to access an asset with JSON fetch enabled, a request is sent 
 Content-Cype: application/json
 Got-Mod-Token: <your JSON key>
 POST:
-[
-  {
-    id : (key)sl_uuid,
-    type : (str)asset_type,
-    asset_id : (int)asset_unique_id
-  },
-  ...
-]
+{
+  data:[
+    {
+      id : (key)sl_uuid,
+      type : (str)asset_type,
+      asset_id : (int)asset_unique_id
+    },
+    ...
+  ]
+}
 </pre>
 
-Note that POST data is just a JSON array, making it easier to read the POST data in LSL, but harder in other languages. In PHP you can use `$post = json_decode(file_get_contents('php://input'), true);`
+Note that POST data is just JSON, making it easier to read the POST data in LSL, but harder in other languages. In PHP you can use `$post = json_decode(file_get_contents('php://input'), true);`
+
+If the request was to an LSL HTTP IN server (agni.secondlife.com), it will add the key "Got-Mod-Token" to the JSON data instead, since LSL's implementation of HTTP is limited to only its own headers and the very minimum standard headers.
 
 The GoT server expects a response using Content-Type: application/json with a JSON object as such:
 <pre>
