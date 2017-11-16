@@ -36,7 +36,7 @@ If you don't want to use an existing library, here is a list of libraries to use
 
 |name|language|url|
 |---|---|---|
-| [GoThongs API LSL](https://github.com/JasXSL/GoThongs-API-LSL) | lsl | Official XOBJ-based library allowing you to make requests and use webhooks by simply using scripts in Second Life |
+| [GoThongs API LSL](https://github.com/JasXSL/GoThongs-API-LSL) | lsl | Official XOBJ-based library allowing you to use the API through Second Life scripts |
 | todo | php | ??? |
 
 
