@@ -162,3 +162,48 @@ Endpoint identifiers are the various request types you can make to the API.
 
 
 
+## SetWebhook
+* Description: Sets the webhook url for your mod. Only recommended when you don't have a proper domain name, such as if you're using LSL HTTP IN
+* Permissions: Must have checked "Allow remote webhook URL updates" in the mod
+* Target: An empty string
+
+**Data:**
+
+|name|type|required|Description|
+|---|---|---|---|
+| url | string | yes | URL to set the webhook to. |
+
+**Response:**
+
+* **Type:** mod_modified
+* **Id:** Unique ID of the mod edited
+
+**Data:**
+
+|name|type|Description|
+|---|---|---|
+| url | string | The URL that was set |
+
+
+
+
+
+## RefreshUserData
+* Description: Refreshes all user data on the HUD. This call is fairly heavy so use it sparingly.
+* Permissions: None
+* Target: A single or an array of SL agent UUIDs
+
+**Data:**
+
+An empty object
+
+**Response:**
+
+* **Type:** user_modified
+* **Id:** SL agent UUID of the user modified
+
+**Data:**
+
+|name|type|Description|
+|---|---|---|
+| updated | integer | 1 |
