@@ -219,6 +219,7 @@ An empty object
 * Target: A single or an array of SL agent UUIDs
 
 **Data:**
+
 |name|type|Description|
 |---|---|---|
 | weapons | array | An array of asset tokens to add |
