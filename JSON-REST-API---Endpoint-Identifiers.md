@@ -215,7 +215,7 @@ An empty object
 
 ## AddAssets
 * Description: Add one or more assets to the user's inventory.
-* Permissions: None
+* Permissions: Target user does not need the mod activated, but the asset needs to be a part of your mod.
 * Target: A single or an array of SL agent UUIDs
 
 **Data:**
