@@ -208,3 +208,33 @@ An empty object
 |name|type|Description|
 |---|---|---|
 | updated | integer | 1 |
+
+
+
+
+
+## AddAssets
+* Description: Add one or more assets to the user's inventory.
+* Permissions: None
+* Target: A single or an array of SL agent UUIDs
+
+**Data:**
+|name|type|Description|
+|---|---|---|
+| weapons | array | An array of asset tokens to add |
+| thongs | array | An array of asset tokens to add |
+| enchants | array | An array of asset tokens to add. Can also be an array of objects: `{token:(str)token, quant:(int)quantity}`  |
+
+**Response:**
+
+* **Type:** user_modified
+* **Id:** SL agent UUID of the user modified
+
+**Data:**
+
+|name|type|Description|
+|---|---|---|
+| weapons | integer | Nr weapons successfully unlocked |
+| thongs | integer | Nr thongs successfully unlocked |
+| enchants | integer | Nr enchants successfully added |
+
