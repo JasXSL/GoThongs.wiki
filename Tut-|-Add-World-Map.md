@@ -1,4 +1,4 @@
-Adding to the world map is similar to editing the world map, except you start from scratch. I'll assume you have read the [Edit World Map](Tut | Edit World Map) guide.
+Adding to the world map is similar to editing the world map, except you start from scratch. I'll assume you have read the [Edit World Map](Tut-|-Edit-World-Map) guide.
 
 Go into your mod and hit new land. Name is the name of the land, and will show when a player visits your land on the world map.
 
