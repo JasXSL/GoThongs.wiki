@@ -1,7 +1,3 @@
-If you want to test your newly create cell you can just say "load live". The only difference between this and playing live is that once you reach the exit you will just receive "celltest complete". Once you're satisfied with all the individual cells, you can test play the entire quest. First off go to jasx.org/lsl/got and find your mod and the quest. At the bottom of the quest editor is a "Start quest on my character" button you can get to start the quest on your character.
-
-Now before you hit the continue button from your HUD, you need to package your mod and install it on your HUD. 
-
 1. Rez the GoThongs Mod Installer (comes with the dev tools which in turn comes with the main HUD). 
 2. Go to your mod's page on http://jasx.org/lsl/got 
 3. Copy the public key from near the top of the page, and paste it into the mod installer description. For now, also add _BETA at the end of it.
@@ -12,7 +8,8 @@ Now before you hit the continue button from your HUD, you need to package your m
 8. If you want to share the mod with someone, you just give them that box.
 9. Once you're ready to release it to the public, remove the _BETA at the end of your key, go to your manifest page and hit MAKE LIVE.
 
-##Adding your mod to the mod page.
+## Adding your mod to the mod page.
+
 1. Make sure your mod is set to PUBLIC [on the mod page](http://jasx.org/lsl/got)
 2. Go into the manifest page and convert your beta manifest to live by hitting MAKE LIVE.
 3. Remove the _BETA at the end of your installer box description.
