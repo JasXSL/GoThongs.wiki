@@ -27,3 +27,7 @@ GoThongs supports 2 player coop, so we will need to place down spawn locations.
 
 ### Tutorials
 Please see the wiki main page for tutorials on how to add things to your level.
+
+If you want to test your newly create cell you can just say "load live". The only difference between this and playing live is that once you reach the exit you will just receive "celltest complete". Once you're satisfied with all the individual cells, you can test play the entire quest. First off go to jasx.org/lsl/got and find your mod and the quest. At the bottom of the quest editor is a "Start quest on my character" button you can get to start the quest on your character.
+
+Now before you hit the continue button from your HUD, you need to [package your mod](Dev%20%7C%20Submit) and install it on your HUD. 
