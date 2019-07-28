@@ -52,6 +52,7 @@ Monster$RF_360_VIEW | 2048 | 0x800 | Ignores the aggro radius penalty for target
 Monster$RF_FOLLOWER | 4096 | 0x1000 | Will not free roam
 
 472 = Dummy monster flags for events
+8664 = Same but animesh 
 
 NPC spells flags
 
