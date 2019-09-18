@@ -29,9 +29,12 @@ Nr. | Type | Description
 13 | key | Icon texture UUID
 14 | str | Rape pack name. Usually the monster uses it's own name, but this can be used to override.
 15 | arr | Drops. [[(str)name, (float)chance]]
-16 | team | 0 for NPC, 1 for PC
-17 | range add | (int)decimeters - Increases the range players can hit this target from.
-18 | height add | (int)decimeters - Offset the height for where LOS is calculated. Default 0.5 above root prim.
+16 | int | 0 for NPC, 1 for PC
+17 | int | decimeters - Increases the range players can hit this target from.
+18 | int | decimeters - Offset the height for where LOS is calculated. Default 0.5 above root prim.
+19 | int | Used for RP. Determines what height the monster is hitting with its melee attacks. 0 = groin or butt, 1 = chest or back, -1 = neither
+20 | float | Hover height of monster. Useful for animesh monsters since their groin is the centerpoint.
+21 | float | Seconds that the monster should be able to "hear" where the player has gone after losing line of sight
 
 Monster runtime flags
 
@@ -50,6 +53,9 @@ Monster$RF_IS_BOSS | 512 | 0x200 | Shows the monster's health as the boss HP bar
 Monster$RF_IS_FLYING | 1024 | 0x400 | Allows the monster to move freely on Z axis
 Monster$RF_360_VIEW | 2048 | 0x800 | Ignores the aggro radius penalty for targets behind the NPC
 Monster$RF_FOLLOWER | 4096 | 0x1000 | Will not free roam
+Monster$RF_ANIMESH | 8192 | 0x2000 | Monster is animesh. Animesh is rotated differently and has a different ground offset.
+Monster$RF_HUMANOID | 16384 | 0x4000 | Monster is a humanoid. This allows some NPC interactions like shambler lick.
+Monster$RF_MINOR | 32768 | 0x8000 | Monster should not drop loot. Good for monsters spawned programmatically.
 
 472 = Dummy monster flags for events
 
