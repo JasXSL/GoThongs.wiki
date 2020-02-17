@@ -12,6 +12,10 @@ Create a box and link it up to your thong. The box should be the root prim. Name
 
 Drag CustomThongScript into the root prim and open it up. At the top you have color, glow, diffuse, bump, specular settings that you need to set up for your thong.
 
-Compile the script and drop got ThongMan into the root prim. Make the root prim fully invisible. Attach your thong (preferably to pelvis). Using edit linked parts you can align the thong. The particles will be coming from the root prim, and any prim named "Main1", "Main2"... in the linkset will have their colors changed when you take hits.
+Compile the script and drop got ThongMan into the root prim. Make the root prim fully invisible. Attach your thong (preferably to pelvis). Using edit linked parts you can align the thong. The particles will be coming from the root prim. If you want to use old alpha swapping frame jiggles, name the links involved in the animation "Main1", "Main2" etc and they will be looped through in order.
+
+If you don't want to use alpha swapping animations, name any prims that should be shown/hidden and color changed "color_not_frame".
+
+If a prim should be shown/hidden, but not colored when taking hits, name it "DISREGARD"
 
 ![](http://jasx.org/lsl/got/media/github_wiki/08_script.jpg)
