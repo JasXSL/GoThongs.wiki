@@ -1,4 +1,4 @@
-To store config data on a monster in your level. You use `$[[task,data]...]`. Here's a reference
+To store config data on a monster in your level. You set its description to `$[[task1,data1],[task2,data2]...]`. Here's a reference
 
 Task | Args | Description
 --- | --- | ---
