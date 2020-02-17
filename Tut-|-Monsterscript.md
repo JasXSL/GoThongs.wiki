@@ -10,7 +10,7 @@ Add it
 
 ![](http://jasx.org/lsl/got/media/github_wiki/09_add.jpg)
 
-Now make a new script, name it ms GoblinPatrol, make it full perm, set it to not running. Open from  your devkit templates ms MonsterScript and copy the script over to ms GoblinPatrol. I'm going to remove the content from timerEvent and remove listen. In onEvt on the bridge init event I'll put multiTimer(["WALK", 0, 1, FALSE]);
+Now make a new script **inside the level root prim**, name it ms GoblinPatrol, make it full perm, set it to not running. Open from  your devkit templates ms MonsterScript and copy the script over to ms GoblinPatrol. I'm going to remove the content from timerEvent and remove listen. In onEvt on the bridge init event I'll put multiTimer(["WALK", 0, 1, FALSE]);
 
 The full script should now look something like:
 <pre>
