@@ -1,8 +1,8 @@
-To store config data on a monster in your level. You use `$[[task,data]]`. Here's a reference
+To store config data on a monster in your level. You use `$[[task,data]...]`. Here's a reference
 
 Task | Args | Description
 --- | --- | ---
-(int)any | (var)data | Sets monster LocalConf data. Look at a monster LocalConf script INI_DATA to see the list of items you can set.
+(int)any | (var)data | Sets monster LocalConf data. Look at a monster LocalConf script INI_DATA (or Monster INI_DATA below).
 "SC" | script1, script2... | Requests scripts to be fetched from the root prim of the current cell. Works for assets as well.
 "HSC" | script1, script2... | Requests scripts to be fetched from the main GoT HUD script repo. Scripts dropped into the monster's inventory will automatically be loaded, but this can be useful to load other scripts on demand such as got Follower.
 "ID" | mixed | Sets an ID and data to be used to raise got Level monster events.
