@@ -8,7 +8,7 @@ GoThongs uses XOBJ shared media. Which means that you will need a DB0 prim:
   * Path cut: 0.15
   * Hollow: 20
 5. Unlink the root prim from the quest. Then link the DB0 prim to the root prim, selecting the root prim last. Then link the level to the root prim. This will make loading faster.
-6. Drop the level scripts from the GoThongs dev kit into the root prim of the cell.
+6. Drop the level scripts from the GoThongs dev kit into the root prim of the cell. Only use one _MAIN script based on if you are making a challenge dungeon or not.
 7. Say in chat **while wearing the HUD**: `debug got Level`
 8. The level should hopefully update all the scripts and tell you that x players have joined.
 
