@@ -1,15 +1,16 @@
 ### Install DB0
 GoThongs uses XOBJ shared media. Which means that you will need a DB0 prim:
 
-1. Create a new standard SL cube. 
-2. Name it DB0
-3. Set the following object parameters
+1. Start by building your level. Then create a root prim like a platform underneath it. Select the level and link it to the root prim (root prim needs to be selected last). Once you start adding monsters to the level, you can not move pieces of the level relative to the root prim. Because all spawns are relative to the root prim.
+2. Create a new standard SL cube. 
+3. Name it DB0
+4. Set the following object parameters
   * Path cut: 0.15
   * Hollow: 20
-4. Unlink the root prim from the quest. Then link the DB0 prim to the root prim, selecting the root prim last. Then link the level to the root prim. This will make loading faster.
-5. Drop the level scripts from the GoThongs dev kit into the root prim of the cell.
-6. Say in chat **while wearing the HUD**: `debug got Level`
-7. The level should hopefully update all the scripts and tell you that x players have joined.
+5. Unlink the root prim from the quest. Then link the DB0 prim to the root prim, selecting the root prim last. Then link the level to the root prim. This will make loading faster.
+6. Drop the level scripts from the GoThongs dev kit into the root prim of the cell.
+7. Say in chat **while wearing the HUD**: `debug got Level`
+8. The level should hopefully update all the scripts and tell you that x players have joined.
 
 **Please note that you HAVE to wear the GoThongs main HUD along with the devtool**
 
