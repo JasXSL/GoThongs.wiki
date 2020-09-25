@@ -47,7 +47,7 @@ Monster$RF_NOROT | 4 | 0x4 | Monster will not rotate
 Monster$RF_NOAGGRO | 8 | 0x8 | Monster will not aggro any new players
 Monster$RF_FREEZE_AGGRO | 16 | 0x10 | Monster will not change aggro target until this is unset.
 Monster$RF_NO_DEATH | 32 | 0x20 | Monster will raise an event on death instead of removing itself.
-Monster$RF_INVUL | 64 | 0x40 | Monster is invulnerable.
+Monster$RF_INVUL | 64 | 0x40 | Monster is invulnerable. Note that this setting also blocks defeat scenes.
 Monster$RF_NO_TARGET | 128 | 0x80 | Monster cannot be targeted.
 Monster$RF_NO_SPELLS | 256 | 0x100 | Monster cannot cast spells.
 Monster$RF_IS_BOSS | 512 | 0x200 | Shows the monster's health as the boss HP bar on your HUD. Only one monster can do this.
@@ -57,6 +57,7 @@ Monster$RF_FOLLOWER | 4096 | 0x1000 | Will not free roam
 Monster$RF_ANIMESH | 8192 | 0x2000 | Monster is animesh. Animesh is rotated differently and has a different ground offset.
 Monster$RF_HUMANOID | 16384 | 0x4000 | Monster is a humanoid. This allows some NPC interactions like shambler lick.
 Monster$RF_MINOR | 32768 | 0x8000 | Monster should not drop loot. Good for monsters spawned programmatically.
+Monster$RF_ALWAYS_R | 65536 | 0x10000 | This overrides the defeat scene restriction for invulnerable monsters.
 
 472 = Dummy monster flags for events
 
