@@ -9,7 +9,7 @@ The first part will cover how to make a custom weapon for you to use yourself.
 <br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_2.jpg)
 3. Attach the weapon to your right hand and align it. Then edit linked parts on the root prim. Set the position and rotation to all zero. Then detach your weapon.
 <br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_3.jpg)
-4. Edit linked parts on the HUD and select the brown box.
+4. Edit linked parts on the HUD and select the brown box (white nowadays, but it's named WEAPONS).
 <br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_4.jpg)
 5. Drop your weapon into the inventory of this box.
 <br />![](http://jasx.org/lsl/got/media/github_wiki/weapon/part_5.jpg)
