@@ -60,6 +60,8 @@ Monster$RF_MINOR | 32768 | 0x8000 | Monster should not drop loot. Good for monst
 Monster$RF_ALWAYS_R | 65536 | 0x10000 | This overrides the defeat scene restriction for invulnerable monsters.
 Monster$RF_FLANKING | 131072 | 0x20000 | Makes the monster try to flank the highest aggro target if they are not targeting the monster.
 Monster$RF_INF_HP | 262144 | 0x40000 | Monster cannot lose HP. Similar to invul but can still be affected by spells and aggro.
+Monster$RF_PASS_WALLS | 524288 | 0x80000 | Monsters will phase through walls. Must be combined with Monster$RF_IS_FLYING They cannot aggro through walls but once aggroed they will not drop aggro even if the player hides.
+
 
 472 = Dummy monster flags for events
 
